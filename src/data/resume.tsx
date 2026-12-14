@@ -18,14 +18,13 @@ import {
  * Berdampak (Jarpak) ID 2652 di SMA Unggulan RUSHD Sragen.
  *
  * Ubah teks di file ini untuk memperbarui isi website. Bagian yang bertanda
- * [ISI MANUAL] harus dilengkapi sendiri oleh pemilik portfolio.
  */
 export const DATA = {
   // ── Identitas ──────────────────────────────────────────────────────────
   name: "Abdul Fattah Nagata Jaya Negara",
   namaPanggilan: "Fattah",
   initials: "AF",
-  url: "https://portfolio-absbsb286.vercel.app", // [ISI MANUAL] ganti bila domain berbeda
+  url: "https://portfolio-absbsb286.vercel.app",
   location: "Surakarta, Jawa Tengah",
   locationLink: "https://www.google.com/maps/place/Surakarta",
   role: "Calon Guru Fisika · Ketua Tim Hibah Jarpak 2652",
@@ -36,7 +35,7 @@ export const DATA = {
 
   // Ringkasan singkat (mendukung Markdown).
   summary:
-    "Saya mahasiswa Pendidikan Fisika FKIP Universitas Sebelas Maret dan **Ketua Pelaksana** tim Hibah Pembelajaran Berdampak (Jarpak) ID 2652 di SMA Unggulan RUSHD Sragen. Selama lima bulan, tim kami menyusun modul mikrokontroler–sensor–IoT, membangun situs **Smart Room**, dan mengembangkan modul *machine learning* untuk siswa SMA. Fokus saya sederhana: menerjemahkan teknologi yang rumit menjadi pengalaman belajar yang benar-benar bisa dipakai siswa.",
+    "Saya mahasiswa Pendidikan Fisika FKIP Universitas Sebelas Maret dan **Ketua Pelaksana** tim Hibah Pembelajaran Berdampak (Jarpak) ID 2652 di SMA Unggulan RUSHD Sragen. Selama lima bulan, tim kami menyusun modul mikrokontroler–sensor–IoT, membangun situs **Smart Room**, dan mengembangkan modul *machine learning* untuk siswa SMA. Fokus saya sederhana: menerjemahkan teknologi yang rumit menjadi pengalaman belajar yang bisa dipakai siswa.",
 
   hero: {
     // Kalimat pembuka pada bagian hero.
@@ -49,7 +48,7 @@ export const DATA = {
     ],
   },
 
-  avatarUrl: "/profil.jpg", // [ISI MANUAL] foto profil rasio 1:1
+  avatarUrl: "/profil.jpg",
 
   // ── Personal brand statement (Poin 2 tugas) ─────────────────────────────
   brand: {
@@ -57,13 +56,13 @@ export const DATA = {
     statement:
       "Saya ingin dikenal sebagai calon guru fisika yang membangun infrastruktur pembelajaran digital: merancang sistem, menyusun modul, dan memimpin tim agar teknologi benar-benar sampai ke tangan siswa.",
     paragraf:
-      "Bagi saya, teknologi dalam pendidikan bukan tujuan, melainkan jembatan. Sensor yang membaca suhu ruang kelas tidak bernilai jika siswa tidak tahu cara memaknainya; modul yang rapi tidak berguna jika tidak pernah dipakai. Karena itu setiap pekerjaan saya diakhiri dengan pertanyaan yang sama: apakah ini membuat siswa lebih mampu berpikir dan memecahkan masalah?",
+      "Sensor yang membaca suhu ruang kelas tidak berguna kalau siswa tidak tahu cara memaknainya. Modul yang rapi tidak berguna kalau tidak pernah dipakai. Karena itu saya menutup setiap pekerjaan dengan pertanyaan yang sama: apakah ini membuat siswa lebih mampu berpikir dan memecahkan masalah?",
     pembeda:
-      "Yang membedakan saya bukan kemampuan memakai teknologi, melainkan kemampuan membangun, menguji, dan mempertanggungjawabkannya bersama tim.",
+      "Yang membedakan saya: saya membangun, menguji, lalu mempertanggungjawabkannya bersama tim.",
     nilai: [
       {
         judul: "Bagi siswa",
-        isi: "Teknologi harus bisa dicoba sendiri, bukan hanya ditonton.",
+        isi: "Siswa harus bisa mencoba sendiri, bukan sekadar menonton.",
       },
       {
         judul: "Bagi guru pamong",
@@ -148,7 +147,7 @@ export const DATA = {
       start: "September 2026",
       end: "Oktober 2026",
       description:
-        "Merancang dan membangun situs Smart Room berbasis Next.js, TypeScript, dan Tailwind di sisi antarmuka, serta Node.js, Supabase, MQTT, dan Socket.IO di sisi data. Fiturnya mencakup pemantauan suhu, kelembapan, gas, kebisingan, dan gerakan secara waktu nyata, kendali perangkat ruangan dari jarak jauh, rekomendasi pengawatan, serta pembuatan kode otomatis. Diuji secara fungsional, keamanan, dan kinerja sebelum diserahkan sebagai acuan proyek siswa.",
+        "Membangun situs Smart Room dengan Next.js, TypeScript, dan Tailwind di antarmuka, ditopang Node.js, Supabase, MQTT, dan Socket.IO di sisi data. Fiturnya memantau suhu, kelembapan, gas, kebisingan, dan gerakan secara waktu nyata, mengendalikan perangkat dari jarak jauh, memberi rekomendasi pengawatan, dan membuat kode otomatis. Sistem diuji fungsional, keamanan, dan kinerja sebelum diserahkan sebagai acuan proyek siswa.",
     },
     {
       company: "Penanggung Jawab Modul Machine Learning",
@@ -206,7 +205,7 @@ export const DATA = {
       nomor: "01",
       judul: "Technology System Builder",
       ringkas: "Membangun sistem digital yang utuh, bukan sekadar memakai alat.",
-      isi: "Merancang dan membangun situs Smart Room dari antarmuka hingga basis data: pemantauan lima parameter ruangan secara waktu nyata, kendali perangkat dari jarak jauh, rekomendasi pengawatan, dan pembuatan kode otomatis. Sistem telah diluncurkan dan digunakan sebagai acuan proyek siswa.",
+      isi: "Membangun situs Smart Room dari antarmuka sampai basis data. Situs ini memantau lima parameter ruangan secara waktu nyata, mengendalikan perangkat dari jarak jauh, memberi rekomendasi pengawatan, dan membuat kode secara otomatis. Sistem sudah diluncurkan dan dipakai sebagai acuan proyek siswa.",
       bukti: "Bukti: Situs Smart Room terverifikasi fungsional, keamanan, dan kinerjanya.",
       gambar: "/kekuatan/kekuatan-1.jpg",
       tag: "Pengembangan sistem",
@@ -224,7 +223,7 @@ export const DATA = {
       nomor: "03",
       judul: "Project Leader",
       ringkas: "Menjaga delapan program kerja tetap selaras dan selesai.",
-      isi: "Memimpin tim lima mahasiswa: menetapkan penanggung jawab tiap kegiatan, menyusun jadwal, memantau capaian luaran, dan menjaga komunikasi dengan sekolah mitra serta dosen pembimbing selama lima bulan pelaksanaan.",
+      isi: "Memimpin tim lima mahasiswa selama lima bulan. Saya menetapkan penanggung jawab tiap kegiatan, menyusun jadwal, memantau capaian luaran, dan menjaga komunikasi dengan sekolah mitra serta dosen pembimbing.",
       bukti: "Bukti: Seluruh program terlaksana; luaran utama tercapai penuh.",
       gambar: "/kekuatan/kekuatan-3.jpg",
       tag: "Kepemimpinan",
@@ -233,7 +232,7 @@ export const DATA = {
       nomor: "04",
       judul: "Complexity Simplifier",
       ringkas: "Merancang antarmuka agar teknologi rumit tetap bisa dipakai siswa.",
-      isi: "Menerjemahkan konfigurasi sensor dan perangkat menjadi alur empat langkah yang terpandu, termasuk pengaturan ambang batas dan alur uji coba. Tujuannya satu: siswa SMA dapat merancang sistem pemantauannya sendiri tanpa menulis kode dari nol.",
+      isi: "Menerjemahkan konfigurasi sensor dan perangkat menjadi alur empat langkah terpandu, termasuk pengaturan ambang batas dan uji coba. Hasilnya, siswa SMA bisa merancang sistem pemantauannya sendiri tanpa menulis kode dari nol.",
       bukti: "Bukti: Alur wizard, ambang batas, dan uji coba terdokumentasi.",
       gambar: "/kekuatan/kekuatan-4.jpg",
       tag: "UX untuk pendidikan",
@@ -314,7 +313,7 @@ export const DATA = {
       technologies: ["Next.js", "TypeScript", "Tailwind", "Supabase", "MQTT", "Socket.IO"],
       links: [],
       video: undefined as string | undefined,
-      image: "/karya/smart-room.jpg", // [ISI MANUAL] tangkapan layar dashboard
+      image: "/karya/smart-room.jpg",
     },
     {
       title: "Modul Machine Learning",
@@ -325,7 +324,7 @@ export const DATA = {
       technologies: ["Python", "Google Colab", "scikit-learn", "ESP32"],
       links: [],
       video: undefined as string | undefined,
-      image: "/karya/modul-ml.jpg", // [ISI MANUAL] sampul modul
+      image: "/karya/modul-ml.jpg",
     },
     {
       title: "Modul Mikrokontroler–Sensor–IoT",
@@ -336,7 +335,7 @@ export const DATA = {
       technologies: ["Arduino", "Sensor", "IoT", "Modul Ajar"],
       links: [],
       video: undefined as string | undefined,
-      image: "/karya/modul-iot.jpg", // [ISI MANUAL] sampul modul
+      image: "/karya/modul-iot.jpg",
     },
     {
       title: "Analisis Dinamika Media Pembelajaran",
@@ -347,7 +346,7 @@ export const DATA = {
       technologies: ["Kajian Literatur", "Observasi", "Evaluasi"],
       links: [],
       video: undefined as string | undefined,
-      image: "/karya/analisis-media.jpg", // [ISI MANUAL] tangkapan halaman laporan
+      image: "/karya/analisis-media.jpg",
     },
   ],
 
@@ -440,17 +439,17 @@ export const DATA = {
     {
       nomor: "01",
       judul: "Memimpin bukan berarti mengerjakan semuanya",
-      isi: "Sebagai ketua, saya belajar bahwa tugas utama bukan menyelesaikan pekerjaan orang lain, melainkan memastikan setiap orang tahu apa yang harus dikerjakan dan kapan. Pembagian penanggung jawab per kegiatan membuat delapan program berjalan tanpa saling menunggu.",
+      isi: "Sebagai ketua, tugas utama saya ternyata bukan menyelesaikan pekerjaan orang lain, tetapi memastikan setiap orang tahu apa yang harus dikerjakan dan kapan. Pembagian penanggung jawab per kegiatan membuat delapan program berjalan tanpa saling menunggu.",
     },
     {
       nomor: "02",
       judul: "Teknologi harus diuji, bukan diasumsikan",
-      isi: "Kebiasaan menguji fungsional, keamanan, dan kinerja mengubah cara saya menilai pekerjaan sendiri. Sistem yang terlihat jalan di layar belum tentu siap dipakai orang lain; bukti pengujian yang membuatnya layak dipercaya.",
+      isi: "Kebiasaan menguji fungsional, keamanan, dan kinerja mengubah cara saya menilai pekerjaan sendiri. Sistem yang terlihat jalan di layar belum tentu siap dipakai orang lain. Yang membuatnya layak dipercaya adalah bukti pengujian.",
     },
     {
       nomor: "03",
       judul: "Kendala lapangan tidak boleh menurunkan target",
-      isi: "Sensor rusak, jaringan tidak stabil, dan waktu yang terbatas adalah kondisi nyata di sekolah. Yang saya latih adalah mencari penggantinya — ganti perangkat, pindah lokasi, sesuaikan materi — tanpa mengubah luaran yang sudah dijanjikan.",
+      isi: "Sensor rusak, jaringan tidak stabil, dan waktu terbatas adalah kondisi nyata di sekolah. Yang saya latih: mencari jalan lain lewat penggantian perangkat, pemindahan lokasi, atau penyesuaian materi, tanpa mengubah luaran yang sudah dijanjikan.",
     },
     {
       nomor: "04",
@@ -460,7 +459,7 @@ export const DATA = {
     {
       nomor: "05",
       judul: "Yang harus terus saya tingkatkan",
-      isi: "Saya masih perlu memperkuat cara menyampaikan gagasan teknis secara lisan di depan forum, mempercepat pengambilan keputusan saat tim menemui jalan buntu, dan memastikan dokumentasi proyek tetap terbaca oleh orang yang tidak terlibat langsung.",
+      isi: "Tiga hal yang sedang saya latih: menyampaikan gagasan teknis secara lisan di depan forum, mengambil keputusan lebih cepat saat tim menemui jalan buntu, dan menulis dokumentasi yang tetap terbaca oleh orang yang tidak terlibat langsung.",
     },
   ],
 
@@ -469,25 +468,25 @@ export const DATA = {
     {
       nomor: "01",
       judul: "Memperdalam rekayasa sistem",
-      isi: "Melanjutkan pengembangan proyek IoT dan web berbasis data, termasuk penanganan data waktu nyata dan keamanan aplikasi, agar kemampuan teknis saya tidak berhenti pada satu proyek.",
+      isi: "Melanjutkan proyek IoT dan web berbasis data, termasuk penanganan data waktu nyata dan keamanan aplikasi.",
       target: "Target: satu proyek sistem teruji per semester.",
     },
     {
       nomor: "02",
       judul: "Mengembangkan penelitian pendidikan",
-      isi: "Menyusun instrumen evaluasi dan mengukur dampak media pembelajaran terhadap pemahaman siswa, bukan hanya menilai kelayakan produknya.",
+      isi: "Menyusun instrumen evaluasi dan mengukur dampak media pembelajaran terhadap pemahaman siswa, tidak berhenti pada penilaian kelayakan produk.",
       target: "Target: satu artikel ilmiah dipublikasikan.",
     },
     {
       nomor: "03",
       judul: "Melatih komunikasi ilmiah",
-      isi: "Berlatih mempresentasikan hasil karya di forum dosen, guru, dan siswa, serta menuliskan proses teknis dengan bahasa yang dapat dipahami audiens non-teknis.",
+      isi: "Mempresentasikan hasil karya di forum dosen, guru, dan siswa, serta menuliskan proses teknis dengan bahasa yang dipahami audiens non-teknis.",
       target: "Target: tampil di minimal dua forum ilmiah per tahun.",
     },
     {
       nomor: "04",
       judul: "Menjaga rekam jejak digital",
-      isi: "Memperbarui portfolio ini setiap semester dan menghubungkannya dengan profil profesional, sehingga setiap karya terdokumentasi dan dapat ditelusuri.",
+      isi: "Memperbarui portfolio ini setiap semester dan menghubungkannya dengan profil profesional.",
       target: "Target: portfolio diperbarui tiap semester, terhubung LinkedIn.",
     },
   ],
@@ -497,7 +496,7 @@ export const DATA = {
     pertanyaan:
       "Setelah menjalani MBKM, apakah personal brand yang saya inginkan sudah sesuai dengan diri saya yang sebenarnya?",
     jawaban:
-      "Sebagian besar sudah. Saya memang menikmati membangun sistem dan menyusun bahan ajar, dan MBKM membuktikan bahwa saya mampu memimpin tim kecil untuk menyelesaikannya. Yang belum sepenuhnya sesuai adalah gambaran saya tentang seorang guru: saya mengira cukup menguasai teknologi, ternyata yang lebih menentukan adalah kemampuan menjelaskan, mendengarkan, dan mengelola kelas. Karena itu brand saya kini berbunyi “membangun infrastruktur pembelajaran digital” — bukan karena teknologinya, tetapi karena tujuannya: membuat siswa lebih mampu berpikir.",
+      "Sebagian besar sudah. Saya menikmati membangun sistem dan menyusun bahan ajar, dan MBKM membuktikan saya bisa memimpin tim kecil untuk menyelesaikannya. Yang berubah adalah gambaran saya tentang seorang guru: saya mengira cukup menguasai teknologi, ternyata yang lebih menentukan adalah kemampuan menjelaskan, mendengarkan, dan mengelola kelas. Karena itu brand saya berbunyi “membangun infrastruktur pembelajaran digital”. Bukan karena teknologinya, tetapi karena tujuannya: membuat siswa lebih mampu berpikir.",
   },
 
   /**

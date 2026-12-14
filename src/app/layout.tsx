@@ -17,7 +17,7 @@ const geistMono = GeistMono;
 export const metadata: Metadata = {
   metadataBase: new URL(DATA.url),
   title: {
-    default: `${DATA.name} — Portfolio Personal Branding`,
+    default: `${DATA.name} · Portfolio Personal Branding`,
     template: `%s | ${DATA.name}`,
   },
   description: DATA.description,
@@ -32,7 +32,7 @@ export const metadata: Metadata = {
   ],
   authors: [{ name: DATA.name }],
   openGraph: {
-    title: `${DATA.name} — ${DATA.tagline}`,
+    title: `${DATA.name} · ${DATA.tagline}`,
     description: DATA.description,
     url: DATA.url,
     siteName: DATA.name,

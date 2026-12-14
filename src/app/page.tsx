@@ -210,7 +210,7 @@ export default function Page() {
                     </div>
                   </div>
                   <div className="text-xs tabular-nums text-muted-foreground text-right flex-none">
-                    {edu.start} — {edu.end}
+                    {edu.start} sampai {edu.end}
                   </div>
                 </Link>
               </BlurFade>

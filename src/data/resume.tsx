@@ -54,7 +54,7 @@ export const DATA = {
   brand: {
     judul: "Personal Brand Statement",
     statement:
-      "Saya ingin dikenal sebagai calon guru fisika yang membangun infrastruktur pembelajaran digital, mulai dari merancang sistem, menyusun modul, sampai memimpin tim agar teknologi benar-benar sampai ke tangan siswa.",
+      "Saya ingin dikenal sebagai calon guru fisika yang membangun infrastruktur pembelajaran digital. Saya merancang sistem, menyusun modul, dan memimpin tim agar teknologi benar-benar sampai ke tangan siswa.",
     paragraf:
       "Sensor yang membaca suhu ruang kelas tidak berguna kalau siswa tidak tahu cara memaknainya. Modul yang rapi tidak berguna kalau tidak pernah dipakai. Karena itu setiap pekerjaan saya tutup dengan pertanyaan yang sama. Apakah ini membuat siswa lebih mampu berpikir dan memecahkan masalah?",
     pembeda:
@@ -62,7 +62,7 @@ export const DATA = {
     nilai: [
       {
         judul: "Bagi siswa",
-        isi: "Siswa harus bisa mencoba sendiri, bukan sekadar menonton.",
+        isi: "Siswa harus memegang alatnya sendiri, bukan menonton dari belakang.",
       },
       {
         judul: "Bagi guru pamong",
@@ -147,7 +147,7 @@ export const DATA = {
       start: "September 2026",
       end: "Oktober 2026",
       description:
-        "Membangun situs Smart Room dengan Next.js, TypeScript, dan Tailwind di antarmuka, ditopang Node.js, Supabase, MQTT, dan Socket.IO di sisi data. Fiturnya memantau suhu, kelembapan, gas, kebisingan, dan gerakan secara waktu nyata, mengendalikan perangkat dari jarak jauh, memberi rekomendasi pengawatan, dan membuat kode otomatis. Sistem diuji fungsional, keamanan, dan kinerja sebelum diserahkan sebagai acuan proyek siswa.",
+        "Membangun situs Smart Room dengan Next.js, TypeScript, dan Tailwind di antarmuka, ditopang Node.js, Supabase, MQTT, dan Socket.IO di sisi data. Fiturnya memantau suhu, kelembapan, gas, kebisingan, dan gerakan secara waktu nyata. Perangkat juga bisa dikendalikan dari jarak jauh, dan sistem memberi rekomendasi pengawatan serta membuat kode otomatis. Sistem diuji fungsional, keamanan, dan kinerja sebelum diserahkan sebagai acuan proyek siswa.",
     },
     {
       company: "Penanggung Jawab Modul Machine Learning",
@@ -204,7 +204,7 @@ export const DATA = {
     {
       nomor: "01",
       judul: "Technology System Builder",
-      ringkas: "Membangun sistem digital yang utuh, bukan sekadar memakai alat.",
+      ringkas: "Membangun sistem digital yang utuh, dari perancangan sampai pemakaian.",
       isi: "Membangun situs Smart Room dari antarmuka sampai basis data. Situs ini memantau lima parameter ruangan secara waktu nyata, mengendalikan perangkat dari jarak jauh, memberi rekomendasi pengawatan, dan membuat kode secara otomatis. Sistem sudah diluncurkan dan dipakai sebagai acuan proyek siswa.",
       bukti: "Terbukti dari situs Smart Room yang terverifikasi fungsional, aman, dan berkinerja baik.",
       gambar: "/kekuatan/kekuatan-1.jpg",
@@ -359,7 +359,7 @@ export const DATA = {
       pj: "Muhammad Afif Al Ayyubi",
       saya: false,
       deskripsi:
-        "Menyusun panduan praktik lima jenis sensor sebagai fondasi pembelajaran fisika berbasis teknologi.",
+        "Menyusun panduan praktik lima jenis sensor sebagai bahan awal pembelajaran fisika berbasis teknologi.",
       gambar: "/kegiatan/kegiatan-1.jpg",
     },
     {
@@ -449,7 +449,7 @@ export const DATA = {
     {
       nomor: "03",
       judul: "Kendala lapangan tidak boleh menurunkan target",
-      isi: "Sensor rusak, jaringan tidak stabil, dan waktu terbatas adalah kondisi nyata di sekolah. Yang saya latih: mencari jalan lain lewat penggantian perangkat, pemindahan lokasi, atau penyesuaian materi, tanpa mengubah luaran yang sudah dijanjikan.",
+      isi: "Sensor rusak, jaringan tidak stabil, dan waktu terbatas adalah kondisi nyata di sekolah. Saya berlatih mencari jalan lain lewat penggantian perangkat, pemindahan lokasi, atau penyesuaian materi, tanpa mengubah luaran yang sudah dijanjikan.",
     },
     {
       nomor: "04",
@@ -459,7 +459,7 @@ export const DATA = {
     {
       nomor: "05",
       judul: "Yang harus terus saya tingkatkan",
-      isi: "Ada tiga hal yang sedang saya latih, yaitu menyampaikan gagasan teknis secara lisan di depan forum, mengambil keputusan lebih cepat saat tim menemui jalan buntu, dan menulis dokumentasi yang tetap terbaca oleh orang yang tidak terlibat langsung.",
+      isi: "Ada tiga hal yang sedang saya latih. Pertama, menyampaikan gagasan teknis secara lisan di depan forum. Kedua, mengambil keputusan lebih cepat saat tim menemui jalan buntu. Ketiga, menulis dokumentasi yang tetap terbaca oleh orang yang tidak terlibat langsung.",
     },
   ],
 
@@ -474,7 +474,7 @@ export const DATA = {
     {
       nomor: "02",
       judul: "Mengembangkan penelitian pendidikan",
-      isi: "Menyusun instrumen evaluasi dan mengukur dampak media pembelajaran terhadap pemahaman siswa, tidak berhenti pada penilaian kelayakan produk.",
+      isi: "Menyusun instrumen evaluasi dan mengukur dampak media pembelajaran terhadap pemahaman siswa, dan tidak berhenti pada penilaian kelayakan produk.",
       target: "Sasarannya satu artikel ilmiah terpublikasi.",
     },
     {
@@ -496,7 +496,7 @@ export const DATA = {
     pertanyaan:
       "Setelah menjalani MBKM, apakah personal brand yang saya inginkan sudah sesuai dengan diri saya yang sebenarnya?",
     jawaban:
-      "Sebagian besar sudah. Saya menikmati membangun sistem dan menyusun bahan ajar, dan MBKM membuktikan saya bisa memimpin tim kecil untuk menyelesaikannya. Yang berubah adalah gambaran saya tentang seorang guru: saya mengira cukup menguasai teknologi, ternyata yang lebih menentukan adalah kemampuan menjelaskan, mendengarkan, dan mengelola kelas. Karena itu brand saya berbunyi “membangun infrastruktur pembelajaran digital”. Bukan karena teknologinya. Yang lebih menentukan adalah bahwa teknologi itu membuat siswa lebih mampu berpikir.",
+      "Sebagian besar sudah. Saya menikmati membangun sistem dan menyusun bahan ajar, dan MBKM membuktikan saya bisa memimpin tim kecil untuk menyelesaikannya. Yang berubah adalah gambaran saya tentang seorang guru. Saya mengira cukup menguasai teknologi, ternyata yang lebih menentukan adalah kemampuan menjelaskan, mendengarkan, dan mengelola kelas. Karena itu brand saya berbunyi “membangun infrastruktur pembelajaran digital”. Teknologi hanya alat. Yang menentukan adalah apakah siswa jadi lebih mampu berpikir.",
   },
 
   /**

@@ -45,9 +45,7 @@ export default function BuktiSection() {
               Bukti Nyata dari Lapangan
             </h2>
             <p className="text-muted-foreground md:text-lg/relaxed lg:text-base/relaxed xl:text-lg/relaxed text-balance text-center max-w-2xl">
-              Lima bukti berikut disusun dengan urutan{" "}
-              <strong className="text-foreground">situasi → tindakan → dampak</strong>
-              , sebagaimana disyaratkan pada ketentuan tugas personal branding.
+              Lima bukti berikut disusun berurutan: situasi, tindakan, lalu dampak.
             </p>
           </div>
         </div>

@@ -86,3 +86,29 @@ Selalu jalankan `npm run build` sebelum menyatakan pekerjaan selesai.
 This version has breaking changes — APIs, conventions, and file structure may all differ from your training data. Read the relevant guide in `node_modules/next/dist/docs/` (resolved from this file's directory; in monorepos the `next` package may not be visible from the repo root) before writing any code. Heed deprecation notices.
 
 <!-- END:nextjs-agent-rules -->
+
+## Aturan penulisan teks (Humanizer)
+
+Teks yang tampil di website harus lolos pemeriksaan di
+`.agent-skills/humanizer/` (adaptasi Bahasa Indonesia dari
+[blader/humanizer](https://github.com/blader/humanizer), MIT).
+
+Aturan utama yang wajib dipatuhi saat menulis atau mengubah teks:
+
+1. **Jangan pakai kalimat penafian.** Contoh yang dilarang:
+   "bukan klaim, melainkan bukti", "sebagaimana disyaratkan tugas",
+   "perlu dilengkapi", "masih berupa placeholder".
+   Penafian merusak kesan profesional dan tidak menambah informasi.
+2. **Hindari pola "bukan X, melainkan Y"** dan "tidak hanya X, tetapi juga Y".
+   Tulis pernyataan langsung.
+3. **Buang kalimat penutup yang mengulang** isi paragraf sebelumnya.
+4. **Pecah kalimat lebih dari ~200 huruf** menjadi dua.
+5. **Hindari titik dua dramatis** ("Tujuannya satu:", "Fokus saya sederhana:")
+   bila isinya bisa ditulis sebagai kalimat biasa.
+6. **Kata yang dicurigai kosong** — ganti dengan angka atau tindakan:
+   holistik, sinergi, komprehensif, transformatif, solutif, optimalisasi
+   (tanpa angka), "di era digital ini", "sangat penting untuk".
+7. **Bahasa penegasan tetap boleh** ("bukan sekadar memakai alat"), karena itu
+   ciri tulisan manusia, bukan penafian.
+
+Fakta, nama, tanggal, dan angka **tidak boleh diubah** saat merapikan teks.

@@ -38,8 +38,8 @@ export default function KekuatanSection() {
               Lima Kekuatan dan Buktinya
             </h2>
             <p className="text-muted-foreground md:text-lg/relaxed lg:text-base/relaxed xl:text-lg/relaxed text-balance text-center max-w-2xl">
-              Setiap kekuatan di bawah ini bukan klaim, melainkan ringkasan dari
-              pekerjaan yang benar-benar dikerjakan selama kegiatan MBKM.
+              Setiap kekuatan di bawah ini disertai pekerjaan yang sudah
+              dikerjakan selama kegiatan MBKM.
             </p>
           </div>
         </div>

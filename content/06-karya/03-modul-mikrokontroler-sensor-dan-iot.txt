@@ -1,0 +1,11 @@
+# ── KARYA 03: Modul Mikrokontroler, Sensor, dan IoT ──
+# teknologi dipisah dengan tanda | (pipa). Gambar boleh berisi kode seperti K01.
+
+judul = Modul Mikrokontroler, Sensor, dan IoT
+tanggal = Agu 2026
+deskripsi = Panduan praktik lima sensor, yaitu intensitas cahaya BH1750, suhu dan kelembapan DHT11/DHT22, kebisingan KY-037 dan GY-MAX4466, serta polutan MQ-135. Telah divalidasi sebelum dipakai.
+teknologi = Arduino | Sensor | IoT | Modul Ajar
+tujuan = #kegiatan
+gambar = K03
+
+

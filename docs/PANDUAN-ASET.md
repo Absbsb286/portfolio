@@ -1,13 +1,19 @@
 # Panduan Aset Gambar
 
-Semua gambar di bawah ini **masih placeholder** dan perlu diganti dengan foto asli.
-Setelah mengganti file dengan nama yang sama, tidak perlu mengubah kode sama sekali.
+Semua gambar disimpan di **satu folder**: `public/gambar/`.
+Setiap berkas memakai **kode pendek** (P01, K01, S01, G01, ...).
+
+**Cara mengganti:** timpa berkas dengan kode yang sama, lalu simpan.
+Nama folder dan nama berkas tidak perlu diubah, tidak ada kode yang perlu disunting.
+Cara memakai nama panjang (mis. `kekuatan-1.jpg`) bisa dilihat di `scripts/pasang-gambar.py`.
+
+Daftar kode lengkap dan cara mengubah teks ada di `docs/CARA-MENGUBAH-KONTEN.md`.
 
 ## 1. Foto profil
 
 | File | Ukuran | Rasio | Keterangan |
 |---|---|---|---|
-| `public/profil.jpg` | min. 400 × 400 px | 1 : 1 (persegi) | Wajah terlihat jelas, latar polos/terang, bukan selfie grup |
+| `public/gambar/P01.jpg` | min. 400 × 400 px | 1 : 1 (persegi) | Wajah terlihat jelas, latar polos/terang, bukan selfie grup |
 
 Tips: potong persegi di tengah wajah, kompres hingga < 200 KB.
 
@@ -15,9 +21,9 @@ Tips: potong persegi di tengah wajah, kompres hingga < 200 KB.
 
 | File | Ukuran | Keterangan |
 |---|---|---|
-| `public/logo/uns.png` | 200 × 200 px | Logo Universitas Sebelas Maret, latar transparan |
-| `public/logo/rushd.png` | 200 × 200 px | Logo SMA Unggulan RUSHD Sragen |
-| `public/logo/jarpak.png` | 200 × 200 px | Logo Hibah Pembelajaran Berdampak / Jarpak |
+| `public/gambar/L01.png` | 200 × 200 px | Logo Universitas Sebelas Maret, latar transparan |
+| `public/gambar/L02.png` | 200 × 200 px | Logo SMA Unggulan RUSHD Sragen |
+| `public/gambar/L03.png` | 200 × 200 px | Logo Hibah Pembelajaran Berdampak / Jarpak |
 
 Semua logo akan ditampilkan dalam lingkaran, jadi **gunakan gambar persegi dengan latar transparan**.
 
@@ -25,10 +31,10 @@ Semua logo akan ditampilkan dalam lingkaran, jadi **gunakan gambar persegi denga
 
 | File | Ukuran | Rasio | Isi yang diharapkan |
 |---|---|---|---|
-| `public/karya/smart-room.jpg` | 1200 × 750 px | 16 : 10 | Tangkapan layar dashboard Smart Room (grafik suhu/kelembapan/kebisingan) |
-| `public/karya/modul-ml.jpg` | 1200 × 750 px | 16 : 10 | Sampul modul "From Sensors to Web Apps" |
-| `public/karya/modul-iot.jpg` | 1200 × 750 px | 16 : 10 | Sampul modul Mikrokontroler–Sensor–IoT |
-| `public/karya/analisis-media.jpg` | 1200 × 750 px | 16 : 10 | Halaman sampul / cuplikan laporan analisis media pembelajaran |
+| `public/gambar/K01.jpg` | 1200 × 750 px | 16 : 10 | Tangkapan layar dashboard Smart Room (grafik suhu/kelembapan/kebisingan) |
+| `public/gambar/K02.jpg` | 1200 × 750 px | 16 : 10 | Sampul modul "From Sensors to Web Apps" |
+| `public/gambar/K03.jpg` | 1200 × 750 px | 16 : 10 | Sampul modul Mikrokontroler–Sensor–IoT |
+| `public/gambar/K04.jpg` | 1200 × 750 px | 16 : 10 | Halaman sampul / cuplikan laporan analisis media pembelajaran |
 
 Tips: gunakan `Win + Shift + S` (Windows) atau `Cmd + Shift + 4` (macOS) untuk tangkapan layar. Simpan sebagai JPG kualitas 80.
 
@@ -36,24 +42,24 @@ Tips: gunakan `Win + Shift + S` (Windows) atau `Cmd + Shift + 4` (macOS) untuk t
 
 | File | Ukuran | Rasio | Isi yang diharapkan |
 |---|---|---|---|
-| `public/kekuatan/kekuatan-1.jpg` | 900 × 600 px | 3 : 2 | Foto/tangkapan layar proyek Smart Room (bukti *Technology System Builder*) |
-| `public/kekuatan/kekuatan-2.jpg` | 900 × 600 px | 3 : 2 | Halaman modul ML atau foto saat menyusun modul (*Instructional Designer*) |
-| `public/kekuatan/kekuatan-3.jpg` | 900 × 600 px | 3 : 2 | Foto bersama tim / rapat koordinasi (*Project Leader*) |
-| `public/kekuatan/kekuatan-4.jpg` | 900 × 600 px | 3 : 2 | Tangkapan alur wizard 4 langkah (*Complexity Simplifier*) |
-| `public/kekuatan/kekuatan-5.jpg` | 900 × 600 px | 3 : 2 | Tangkapan tabel hasil pengujian (*Evidence-driven*) |
+| `public/gambar/S01.jpg` | 900 × 600 px | 3 : 2 | Foto/tangkapan layar proyek Smart Room (bukti *Technology System Builder*) |
+| `public/gambar/S02.jpg` | 900 × 600 px | 3 : 2 | Halaman modul ML atau foto saat menyusun modul (*Instructional Designer*) |
+| `public/gambar/S03.jpg` | 900 × 600 px | 3 : 2 | Foto bersama tim / rapat koordinasi (*Project Leader*) |
+| `public/gambar/S04.jpg` | 900 × 600 px | 3 : 2 | Tangkapan alur wizard 4 langkah (*Complexity Simplifier*) |
+| `public/gambar/S05.jpg` | 900 × 600 px | 3 : 2 | Tangkapan tabel hasil pengujian (*Evidence-driven*) |
 
 ## 5. Foto dokumentasi 8 kegiatan
 
 | File | Kegiatan | Isi yang diharapkan |
 |---|---|---|
-| `public/kegiatan/kegiatan-1.jpg` | Penyusunan Modul Mikrokontroler–Sensor–IoT | Foto sesi penyusunan / sampul modul |
-| `public/kegiatan/kegiatan-2.jpg` | Pembinaan Rutin Integrasi Mikrokontroler–Sensor–IoT | Foto siswa merangkai sensor |
-| `public/kegiatan/kegiatan-3.jpg` | Penyusunan Situs Web Smart Room | Tangkapan layar atau foto saat mengembangkan situs |
-| `public/kegiatan/kegiatan-4.jpg` | Pembinaan Rutin Penulisan Ilmiah | Foto sesi pembinaan menulis |
-| `public/kegiatan/kegiatan-5.jpg` | Pelatihan Proyek Berbasis IoT | Foto siswa dengan proyek IoT |
-| `public/kegiatan/kegiatan-6.jpg` | Penyusunan Machine Learning | Foto sesi pengolahan data / layar Google Colab |
-| `public/kegiatan/kegiatan-7.jpg` | Penyusunan Modul Machine Learning | Foto penyusunan modul |
-| `public/kegiatan/kegiatan-8.jpg` | Sosialisasi Hasil Machine Learning | Foto forum sosialisasi |
+| `public/gambar/G01.jpg` | Penyusunan Modul Mikrokontroler–Sensor–IoT | Foto sesi penyusunan / sampul modul |
+| `public/gambar/G02.jpg` | Pembinaan Rutin Integrasi Mikrokontroler–Sensor–IoT | Foto siswa merangkai sensor |
+| `public/gambar/G03.jpg` | Penyusunan Situs Web Smart Room | Tangkapan layar atau foto saat mengembangkan situs |
+| `public/gambar/G04.jpg` | Pembinaan Rutin Penulisan Ilmiah | Foto sesi pembinaan menulis |
+| `public/gambar/G05.jpg` | Pelatihan Proyek Berbasis IoT | Foto siswa dengan proyek IoT |
+| `public/gambar/G06.jpg` | Penyusunan Machine Learning | Foto sesi pengolahan data / layar Google Colab |
+| `public/gambar/G07.jpg` | Penyusunan Modul Machine Learning | Foto penyusunan modul |
+| `public/gambar/G08.jpg` | Sosialisasi Hasil Machine Learning | Foto forum sosialisasi |
 
 Semua foto kegiatan ditampilkan dengan **potongan lanskap 16 : 10**, minimal 800 × 500 px.
 
@@ -136,7 +142,7 @@ Skrip `scripts/pasang-gambar.py` melakukan semua ini otomatis:
 - membetulkan orientasi foto HP yang terbalik
 - memotong ke rasio yang benar dari titik tengah, tanpa meregangkan gambar
 - menurunkan kualitas bertahap sampai ukuran berkas di bawah batas
-- membuat folder `logo/`, `karya/`, `kekuatan/`, `kegiatan/` bila belum ada
+- menulis hasil ke `public/gambar/` dengan kode yang benar (P01, K01, S01, G01, ...)
 - menampilkan laporan: mana yang berhasil, mana yang belum ada
 
 Untuk logo, skrip memakai mode "pas" (gambar utuh dengan latar putih) agar logo tidak terpotong.

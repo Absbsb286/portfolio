@@ -1,0 +1,8 @@
+# ── BUKTI 05: Evidence-driven Problem Solver ──
+
+judul = Menjawab kendala lapangan tanpa menurunkan target
+brand = Evidence-driven Problem Solver
+situasi = Kegiatan terhambat sensor rusak, jaringan internet tidak stabil, keterbatasan waktu pembelajaran, dan kesulitan perangkat lunak pengelola referensi.
+tindakan = Menyesuaikan materi, mengganti perangkat, memilih lokasi dengan jaringan lebih baik, serta memberikan pendampingan teknis langsung.
+dampak = Kegiatan tetap berjalan sesuai jadwal dan target luaran tidak diturunkan.
+

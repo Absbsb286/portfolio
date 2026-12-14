@@ -1,0 +1,11 @@
+# ── KEGIATAN 01: Penyusunan Modul Mikrokontroler, Sensor, dan IoT ──
+# saya = ya bila kegiatan ini Anda pimpin langsung, tidak bila bukan.
+
+nomor = 01
+judul = Penyusunan Modul Mikrokontroler, Sensor, dan IoT
+tanggal = 10 sampai 28 Agustus 2026
+pj = Muhammad Afif Al Ayyubi
+saya = tidak
+deskripsi = Menyusun panduan praktik lima jenis sensor sebagai bahan awal pembelajaran fisika berbasis teknologi.
+gambar = G01
+

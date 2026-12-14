@@ -1,0 +1,7 @@
+# ── RENCANA 04 ──
+
+nomor = 04
+judul = Menjaga rekam jejak digital
+isi = Memperbarui portfolio ini setiap semester dan menghubungkannya dengan profil profesional.
+target = Sasarannya portfolio diperbarui tiap semester, lalu dihubungkan ke LinkedIn.
+

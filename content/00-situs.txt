@@ -1,0 +1,13 @@
+# ── IDENTITAS SITUS ────────────────────────────────────────────────────
+# Dipakai di judul tab browser dan deskripsi mesin pencari.
+# Satu baris satu isian. Teks setelah tanda = boleh diubah, lalu simpan.
+
+nama = Abdul Fattah Nagata Jaya Negara
+nama_panggilan = Fattah
+lokasi = Surakarta, Jawa Tengah
+lokasi_tautan = https://www.google.com/maps/place/Surakarta
+url = https://portfolio-absbsb286.vercel.app
+akhiran_judul = Portfolio Personal Branding
+deskripsi = Calon guru fisika yang percaya bahwa literasi teknologi tidak cukup diajarkan lewat ceramah. Karena itu saya membangun sistemnya.
+kata_kunci = portfolio | personal branding | calon guru fisika | Pendidikan Fisika UNS | Hibah Jarpak | IoT | machine learning
+

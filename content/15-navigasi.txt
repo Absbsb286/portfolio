@@ -1,0 +1,51 @@
+# ── NAVIGASI DOCK BAWAH ────────────────────────────────────────────────
+# Ikon yang tersedia: beranda, tentang, brand, kekuatan, bukti, karya,
+# kegiatan, refleksi, kontak.
+
+label_tema = Theme
+
+[tautan.1]
+label = Beranda
+tujuan = /#hero
+ikon = beranda
+
+[tautan.2]
+label = Tentang
+tujuan = /#tentang
+ikon = tentang
+
+[tautan.3]
+label = Brand
+tujuan = /#brand
+ikon = brand
+
+[tautan.4]
+label = Kekuatan
+tujuan = /#kekuatan
+ikon = kekuatan
+
+[tautan.5]
+label = Bukti
+tujuan = /#bukti
+ikon = bukti
+
+[tautan.6]
+label = Karya
+tujuan = /#karya
+ikon = karya
+
+[tautan.7]
+label = Kegiatan
+tujuan = /#kegiatan
+ikon = kegiatan
+
+[tautan.8]
+label = Refleksi
+tujuan = /#refleksi
+ikon = refleksi
+
+[tautan.9]
+label = Kontak
+tujuan = /#kontak
+ikon = kontak
+

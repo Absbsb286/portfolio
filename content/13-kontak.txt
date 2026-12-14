@@ -1,0 +1,30 @@
+# ── KONTAK ─────────────────────────────────────────────────────────────
+# Untuk menambah akun (misalnya LinkedIn), tambahkan blok [sosial.4] baru.
+# Ikon yang tersedia: whatsapp, email, github, linkedin, x, youtube, globe.
+
+label = Kontak
+judul = Mari Berdiskusi
+isi = Terbuka untuk diskusi mengenai pembelajaran fisika berbasis teknologi, pengembangan media pembelajaran, maupun kolaborasi proyek IoT dan machine learning di sekolah.
+tombol_email = Kirim Email
+tombol_whatsapp = WhatsApp
+email = abdulfattahn@student.uns.ac.id
+telepon = +6283838324369
+
+[sosial.1]
+nama = WhatsApp
+url = https://wa.me/6283838324369
+ikon = whatsapp
+di_navbar = ya
+
+[sosial.2]
+nama = Email
+url = mailto:abdulfattahn@student.uns.ac.id
+ikon = email
+di_navbar = ya
+
+[sosial.3]
+nama = GitHub
+url = https://github.com/Absbsb286
+ikon = github
+di_navbar = ya
+

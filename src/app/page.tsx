@@ -2,7 +2,7 @@ import BlurFade from "@/components/magicui/blur-fade";
 import BlurFadeText from "@/components/magicui/blur-fade-text";
 import { Avatar, AvatarFallback, AvatarImage } from "@/components/ui/avatar";
 import { Badge } from "@/components/ui/badge";
-import { DATA } from "@/data/resume";
+import { DATA, TEKS } from "@/data";
 import Link from "next/link";
 import Markdown from "react-markdown";
 
@@ -64,16 +64,16 @@ export default function Page() {
               <BlurFade delay={DELAY * 3}>
                 <div className="flex flex-wrap items-center gap-2 pt-2">
                   <Link
-                    href="#karya"
+                    href={DATA.hero.tombol[0]?.tujuan || "#karya"}
                     className="inline-flex h-9 items-center rounded-lg bg-primary px-4 text-sm font-medium text-primary-foreground hover:bg-primary/90 transition-colors"
                   >
-                    Lihat Karya
+                    {DATA.hero.tombol[0]?.label || "Lihat Karya"}
                   </Link>
                   <Link
-                    href="#bukti"
+                    href={DATA.hero.tombol[1]?.tujuan || "#bukti"}
                     className="inline-flex h-9 items-center rounded-lg border border-border px-4 text-sm font-medium hover:bg-muted transition-colors"
                   >
-                    Bukti Personal Branding
+                    {DATA.hero.tombol[1]?.label || "Bukti Personal Branding"}
                   </Link>
                 </div>
               </BlurFade>
@@ -109,7 +109,7 @@ export default function Page() {
       <section id="tentang" className="scroll-mt-24">
         <div className="flex min-h-0 flex-col gap-y-4">
           <BlurFade delay={DELAY * 2}>
-            <h2 className="text-xl font-bold">Tentang</h2>
+            <h2 className="text-xl font-bold">{TEKS.tentang.judul}</h2>
           </BlurFade>
           <BlurFade delay={DELAY * 3}>
             <div className="prose max-w-full text-pretty font-sans leading-relaxed text-muted-foreground dark:prose-invert prose-sm sm:prose-base">
@@ -142,10 +142,10 @@ export default function Page() {
       <section id="peran" className="scroll-mt-24">
         <div className="flex min-h-0 flex-col gap-y-6">
           <BlurFade delay={DELAY * 2}>
-            <h2 className="text-xl font-bold">Peran &amp; Kontribusi</h2>
+            <h2 className="text-xl font-bold">{TEKS.peran.judul}</h2>
           </BlurFade>
           <BlurFade delay={DELAY * 3}>
-            <WorkSection />
+            <WorkSection daftar={DATA.work} />
           </BlurFade>
         </div>
       </section>
@@ -154,7 +154,7 @@ export default function Page() {
       <section id="keahlian" className="scroll-mt-24">
         <div className="flex min-h-0 flex-col gap-y-4">
           <BlurFade delay={DELAY * 2}>
-            <h2 className="text-xl font-bold">Keahlian</h2>
+            <h2 className="text-xl font-bold">{TEKS.keahlian.judul}</h2>
           </BlurFade>
           <div className="flex flex-wrap gap-2">
             {DATA.skills.map((skill, id) => (
@@ -180,7 +180,7 @@ export default function Page() {
       <section id="pendidikan" className="scroll-mt-24">
         <div className="flex min-h-0 flex-col gap-y-6">
           <BlurFade delay={DELAY * 2}>
-            <h2 className="text-xl font-bold">Pendidikan &amp; Mitra</h2>
+            <h2 className="text-xl font-bold">{TEKS.pendidikan.judul}</h2>
           </BlurFade>
           <div className="flex flex-col gap-6">
             {DATA.education.map((edu, index) => (
@@ -232,7 +232,7 @@ export default function Page() {
           <p className="text-xs font-medium">{DATA.program.judul}</p>
           <p className="text-xs text-muted-foreground leading-relaxed">
             {DATA.program.nama} ID {DATA.program.id} · {DATA.program.skema} ·{" "}
-            {DATA.program.mitra} · Dosen pembimbing {DATA.program.pembimbing}
+            {DATA.program.mitra} · {TEKS.program?.labelPembimbing || "Dosen pembimbing"} {DATA.program.pembimbing}
           </p>
           <div className="flex flex-wrap gap-1.5 pt-1">
             {DATA.program.sdgs.map((sdg) => (

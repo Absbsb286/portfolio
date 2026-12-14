@@ -1,0 +1,6 @@
+# ── JUDUL BAGIAN REFLEKSI ──────────────────────────────────────────────
+
+label = Refleksi
+judul = Refleksi Perkembangan Diri
+intro = Apa yang berubah selama lima bulan mendampingi siswa dan memimpin tim, termasuk hal yang masih perlu saya perbaiki.
+

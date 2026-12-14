@@ -1,0 +1,18 @@
+# ── KEAHLIAN ───────────────────────────────────────────────────────────
+
+judul = Keahlian
+
+[daftar]
+- Next.js
+- React
+- TypeScript
+- Tailwind CSS
+- Node.js
+- Supabase
+- MQTT / IoT
+- Python
+- Google Colab
+- scikit-learn
+- ESP32
+- Desain Modul Ajar
+

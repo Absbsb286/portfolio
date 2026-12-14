@@ -1,0 +1,7 @@
+# ── RENCANA 01 ──
+
+nomor = 01
+judul = Memperdalam rekayasa sistem
+isi = Melanjutkan proyek IoT dan web berbasis data, termasuk penanganan data waktu nyata dan keamanan aplikasi.
+target = Sasarannya satu proyek sistem teruji setiap semester.
+

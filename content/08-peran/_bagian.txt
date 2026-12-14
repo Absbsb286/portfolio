@@ -1,0 +1,3 @@
+# ── JUDUL BAGIAN PERAN ─────────────────────────────────────────────────
+
+judul = Peran & Kontribusi

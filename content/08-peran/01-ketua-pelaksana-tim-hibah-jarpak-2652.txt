@@ -1,0 +1,9 @@
+# ── PERAN 01: Ketua Pelaksana Tim Hibah Jarpak 2652 ──
+
+jabatan = Ketua Pelaksana Tim Hibah Jarpak 2652
+judul = Penguatan Kompetensi Machine Learning Berbasis Mikrokontroler & IoT
+mulai = Agustus 2026
+selesai = Desember 2026
+deskripsi = Memimpin tim 5 mahasiswa dengan 8 program kerja selama 5 bulan. Menyusun pembagian penanggung jawab, jadwal pelaksanaan, dan pelacakan capaian luaran. Mengoordinasikan komunikasi dengan sekolah mitra dan dosen pembimbing. Seluruh program terlaksana dan luaran utamanya, modul mikrokontroler, sensor, dan IoT serta situs Smart Room, tercapai penuh.
+logo = L03
+

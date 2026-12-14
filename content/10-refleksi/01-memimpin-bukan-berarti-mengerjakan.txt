@@ -1,0 +1,6 @@
+# ── REFLEKSI 01 ──
+
+nomor = 01
+judul = Memimpin bukan berarti mengerjakan semuanya
+isi = Sebagai ketua, tugas utama saya ternyata bukan menyelesaikan pekerjaan orang lain, tetapi memastikan setiap orang tahu apa yang harus dikerjakan dan kapan. Pembagian penanggung jawab per kegiatan membuat delapan program berjalan tanpa saling menunggu.
+

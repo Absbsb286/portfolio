@@ -1,0 +1,29 @@
+# ── HERO ───────────────────────────────────────────────────────────────
+# Kartu paling atas halaman.
+
+tagline = Membangun Infrastruktur Digital untuk Pembelajaran
+peran = Calon Guru Fisika · Ketua Tim Hibah Jarpak 2652
+deskripsi = Calon guru fisika yang percaya bahwa literasi teknologi tidak cukup diajarkan lewat ceramah. Karena itu saya membangun sistemnya.
+foto = P01
+inisial = AF
+
+[statistik.1]
+angka = 5
+label = bulan pendampingan
+
+[statistik.2]
+angka = 8
+label = program kerja
+
+[statistik.3]
+angka = 3
+label = produk digital
+
+[tombol.1]
+label = Lihat Karya
+tujuan = #karya
+
+[tombol.2]
+label = Bukti Personal Branding
+tujuan = #bukti
+

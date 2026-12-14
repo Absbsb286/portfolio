@@ -1,0 +1,9 @@
+# ── PERAN 02: Penanggung Jawab Situs Web Smart Room ──
+
+jabatan = Penanggung Jawab Situs Web Smart Room
+judul = Program percontohan IoT untuk pemantauan & kendali ruangan
+mulai = September 2026
+selesai = Oktober 2026
+deskripsi = Membangun situs Smart Room dengan Next.js, TypeScript, dan Tailwind di antarmuka, ditopang Node.js, Supabase, MQTT, dan Socket.IO di sisi data. Fiturnya memantau suhu, kelembapan, gas, kebisingan, dan gerakan secara waktu nyata. Perangkat juga bisa dikendalikan dari jarak jauh, dan sistem memberi rekomendasi pengawatan serta membuat kode otomatis. Sistem diuji fungsional, keamanan, dan kinerja sebelum diserahkan sebagai acuan proyek siswa.
+logo = L03
+

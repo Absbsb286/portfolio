@@ -1,0 +1,25 @@
+FOLDER GAMBAR BERKODE
+=====================
+
+Setiap berkas di folder ini dinamai kode pendek.
+Kode itu yang ditulis di berkas content/*.txt.
+
+  P01        foto profil (hero)                 400 x 400
+  L01        logo Universitas Sebelas Maret     200 x 200
+  L02        logo SMA Unggulan RUSHD Sragen     200 x 200
+  L03        logo Jarpak                        200 x 200
+  K01-K04    gambar kartu karya                1200 x 750
+  S01-S05    gambar bukti kekuatan 01 sampai 05 900 x 600
+  G01-G08    gambar dokumentasi kegiatan 01-08  800 x 500
+
+CARA MENGGANTI GAMBAR
+---------------------
+  1. Siapkan foto baru.
+  2. Beri nama sama dengan kode, misalnya S01.jpg.
+  3. Timpa berkas lama di folder ini.
+  4. Simpan. Website otomatis memakai gambar baru.
+
+Tidak perlu mengubah kode. Ekstensi boleh berbeda (jpg, png, webp, avif),
+yang penting kodenya sama.
+
+Berkas BACA-DULU.txt ini tidak dipakai website.

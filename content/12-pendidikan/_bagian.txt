@@ -1,0 +1,4 @@
+# ── JUDUL BAGIAN PENDIDIKAN ────────────────────────────────────────────
+
+judul = Pendidikan & Mitra
+

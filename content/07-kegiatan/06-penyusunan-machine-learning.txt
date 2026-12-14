@@ -1,0 +1,11 @@
+# ── KEGIATAN 06: Penyusunan Machine Learning ──
+# saya = ya bila kegiatan ini Anda pimpin langsung, tidak bila bukan.
+
+nomor = 06
+judul = Penyusunan Machine Learning
+tanggal = 30 Oktober sampai 20 November 2026
+pj = Naufal Rafi Radhiansyah
+saya = tidak
+deskripsi = Mengolah data mentah sensor menjadi kumpulan data siap latih, lalu membangun model prediksi kondisi lingkungan.
+gambar = G06
+

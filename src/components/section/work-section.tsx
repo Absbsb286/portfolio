@@ -7,7 +7,6 @@ import {
   AccordionItem,
   AccordionTrigger,
 } from "@/components/ui/accordion";
-import { DATA } from "@/data/resume";
 import { ChevronDown, ChevronRight } from "lucide-react";
 import { cn } from "@/lib/utils";
 
@@ -30,10 +29,23 @@ function LogoImage({ src, alt }: { src: string; alt: string }) {
   );
 }
 
-export default function WorkSection() {
+export type PeranItem = {
+  company: string;
+  title: string;
+  logoUrl: string;
+  start: string;
+  end: string;
+  description: string;
+};
+
+export default function WorkSection({
+  daftar = [],
+}: {
+  daftar?: PeranItem[];
+}) {
   return (
     <Accordion type="single" collapsible className="w-full grid gap-6">
-      {DATA.work.map((work) => (
+      {daftar.map((work) => (
         <AccordionItem
           key={work.company}
           value={work.company}
@@ -71,7 +83,7 @@ export default function WorkSection() {
               </div>
               <div className="flex items-center gap-1 text-xs tabular-nums text-muted-foreground text-right flex-none">
                 <span>
-                  {work.start} - {work.end ?? "Present"}
+                  {work.start} - {work.end}
                 </span>
               </div>
             </div>

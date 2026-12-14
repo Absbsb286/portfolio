@@ -1,0 +1,6 @@
+# ── TENTANG ────────────────────────────────────────────────────────────
+# Mendukung Markdown: **tebal**, *miring*, dan [tautan](https://...)
+
+judul = Tentang
+isi = Saya mahasiswa Pendidikan Fisika FKIP Universitas Sebelas Maret dan **Ketua Pelaksana** tim Hibah Pembelajaran Berdampak (Jarpak) ID 2652 di SMA Unggulan RUSHD Sragen. Selama lima bulan, tim kami menyusun modul mikrokontroler, sensor, dan IoT, membangun situs **Smart Room**, dan mengembangkan modul *machine learning* untuk siswa SMA. Saya memusatkan diri pada satu hal, yaitu menerjemahkan teknologi yang rumit menjadi pengalaman belajar yang bisa dipakai siswa.
+

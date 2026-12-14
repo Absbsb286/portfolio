@@ -1,0 +1,6 @@
+# ── REFLEKSI 04 ──
+
+nomor = 04
+judul = Menulis modul mengajarkan kejelasan berpikir
+isi = Menyusun 32 jam pelajaran memaksa saya membedakan antara paham dan bisa menjelaskan. Analogi sehari-hari, kode pendek, dan dua jalur praktikum lahir dari kebutuhan siswa, bukan dari selera saya.
+

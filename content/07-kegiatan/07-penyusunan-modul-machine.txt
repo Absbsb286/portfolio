@@ -1,0 +1,11 @@
+# ── KEGIATAN 07: Penyusunan Modul Machine Learning ──
+# saya = ya bila kegiatan ini Anda pimpin langsung, tidak bila bukan.
+
+nomor = 07
+judul = Penyusunan Modul Machine Learning
+tanggal = 30 Oktober sampai 20 November 2026
+pj = Abdul Fattah Nagata Jaya Negara
+saya = ya
+deskripsi = Menulis modul 7 bab agar kecerdasan buatan dapat dipelajari bertahap oleh siswa sekolah menengah.
+gambar = G07
+

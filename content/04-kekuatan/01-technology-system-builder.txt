@@ -1,0 +1,11 @@
+# ── KEKUATAN 01: Technology System Builder ──
+# gambar = kode berkas di public/gambar (contoh: S01 berarti public/gambar/S01.jpg)
+
+nomor = 01
+judul = Technology System Builder
+tag = Pengembangan sistem
+ringkas = Membangun sistem digital yang utuh, dari perancangan sampai pemakaian.
+isi = Membangun situs Smart Room dari antarmuka sampai basis data. Situs ini memantau lima parameter ruangan secara waktu nyata, mengendalikan perangkat dari jarak jauh, memberi rekomendasi pengawatan, dan membuat kode secara otomatis. Sistem sudah diluncurkan dan dipakai sebagai acuan proyek siswa.
+bukti = Terbukti dari situs Smart Room yang terverifikasi fungsional, aman, dan berkinerja baik.
+gambar = S01
+

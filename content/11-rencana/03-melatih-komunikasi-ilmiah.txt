@@ -1,0 +1,7 @@
+# ── RENCANA 03 ──
+
+nomor = 03
+judul = Melatih komunikasi ilmiah
+isi = Mempresentasikan hasil karya di forum dosen, guru, dan siswa, serta menuliskan proses teknis dengan bahasa yang dipahami audiens non-teknis.
+target = Sasarannya tampil di minimal dua forum ilmiah setiap tahun.
+

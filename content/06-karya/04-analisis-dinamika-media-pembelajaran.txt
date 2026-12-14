@@ -1,0 +1,11 @@
+# ── KARYA 04: Analisis Dinamika Media Pembelajaran ──
+# teknologi dipisah dengan tanda | (pipa). Gambar boleh berisi kode seperti K01.
+
+judul = Analisis Dinamika Media Pembelajaran
+tanggal = Des 2026
+deskripsi = Kajian literatur media pembelajaran fisika dari 2016 sampai 2026, dilengkapi observasi kelas, wawancara guru, survei siswa, dan rekomendasi perbaikan pemanfaatan media.
+teknologi = Kajian Literatur | Observasi | Evaluasi
+tujuan = #kegiatan
+gambar = K04
+
+

@@ -1,6 +1,7 @@
-import { DATA } from "@/data/resume";
+import { DATA, TEKS } from "@/data";
 import BlurFade from "@/components/magicui/blur-fade";
 import { Badge } from "@/components/ui/badge";
+import TeksIntro from "@/components/teks-intro";
 
 const DELAY = 0.04;
 
@@ -13,20 +14,17 @@ export default function KegiatanSection() {
             <div className="flex-1 h-px bg-linear-to-r from-transparent from-5% via-border via-95% to-transparent" />
             <div className="border bg-primary z-10 rounded-xl px-4 py-1">
               <span className="text-background text-sm font-medium">
-                Dokumentasi MBKM
+                {TEKS.kegiatan.label}
               </span>
             </div>
             <div className="flex-1 h-px bg-linear-to-l from-transparent from-5% via-border via-95% to-transparent" />
           </div>
           <div className="flex flex-col gap-y-3 items-center justify-center">
             <h2 className="text-3xl font-bold tracking-tighter sm:text-4xl text-center">
-              Delapan Program Kerja
+              {TEKS.kegiatan.judul}
             </h2>
             <p className="text-muted-foreground md:text-lg/relaxed lg:text-base/relaxed xl:text-lg/relaxed text-balance text-center max-w-2xl">
-              Kegiatan Hibah Jarpak ID 2652 di SMA Unggulan RUSHD Sragen,
-              Agustus sampai Desember 2026. Dua kegiatan bertanda{" "}
-              <strong className="text-foreground">Penanggung Jawab</strong> saya
-              pimpin langsung.
+              <TeksIntro teks={TEKS.kegiatan.intro} tebal={TEKS.kegiatan.tandaPj} />
             </p>
           </div>
         </div>
@@ -49,7 +47,7 @@ export default function KegiatanSection() {
                   {item.saya && (
                     <span className="absolute top-2 right-2">
                       <Badge className="text-[10px] bg-primary text-primary-foreground">
-                        Penanggung Jawab
+                        {TEKS.kegiatan.tandaPj}
                       </Badge>
                     </span>
                   )}
@@ -63,7 +61,7 @@ export default function KegiatanSection() {
                     {item.deskripsi}
                   </p>
                   <p className="text-[11px] text-muted-foreground border-t border-border pt-2 mt-1">
-                    PJ: {item.pj}
+                    {`${TEKS.kegiatan.labelPj}: ${item.pj}`}
                   </p>
                 </div>
               </article>

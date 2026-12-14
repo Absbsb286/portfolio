@@ -1,0 +1,6 @@
+# ── REFLEKSI AKHIR (pertanyaan penutup) ────────────────────────────────
+
+label = Refleksi Akhir
+pertanyaan = Setelah menjalani MBKM, apakah personal brand yang saya inginkan sudah sesuai dengan diri saya yang sebenarnya?
+jawaban = Sebagian besar sudah. Saya menikmati membangun sistem dan menyusun bahan ajar, dan MBKM membuktikan saya bisa memimpin tim kecil untuk menyelesaikannya. Yang berubah adalah gambaran saya tentang seorang guru. Saya mengira cukup menguasai teknologi, ternyata yang lebih menentukan adalah kemampuan menjelaskan, mendengarkan, dan mengelola kelas. Karena itu brand saya berbunyi “membangun infrastruktur pembelajaran digital”. Teknologi hanya alat. Yang menentukan adalah apakah siswa jadi lebih mampu berpikir.
+

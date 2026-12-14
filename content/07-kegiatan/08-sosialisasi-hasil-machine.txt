@@ -1,0 +1,11 @@
+# ── KEGIATAN 08: Sosialisasi Hasil Machine Learning ──
+# saya = ya bila kegiatan ini Anda pimpin langsung, tidak bila bukan.
+
+nomor = 08
+judul = Sosialisasi Hasil Machine Learning
+tanggal = 27 November 2026
+pj = Wardah Aulia
+saya = tidak
+deskripsi = Memperkenalkan manfaat, peluang, dan tantangan kecerdasan buatan kepada guru serta siswa.
+gambar = G08
+

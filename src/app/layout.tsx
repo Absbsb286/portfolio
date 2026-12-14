@@ -1,7 +1,7 @@
 import Navbar from "@/components/navbar";
 import { ThemeProvider } from "@/components/theme-provider";
 import { TooltipProvider } from "@/components/ui/tooltip";
-import { DATA } from "@/data/resume";
+import { DATA, SITUS } from "@/data";
 import { cn } from "@/lib/utils";
 import type { Metadata } from "next";
 import { GeistSans } from "geist/font/sans";
@@ -15,27 +15,19 @@ const geist = GeistSans;
 const geistMono = GeistMono;
 
 export const metadata: Metadata = {
-  metadataBase: new URL(DATA.url),
+  metadataBase: new URL(SITUS.url),
   title: {
-    default: `${DATA.name} · Portfolio Personal Branding`,
-    template: `%s | ${DATA.name}`,
+    default: `${SITUS.nama} · ${SITUS.akhiranJudul}`,
+    template: `%s | ${SITUS.nama}`,
   },
-  description: DATA.description,
-  keywords: [
-    "portfolio",
-    "personal branding",
-    "calon guru fisika",
-    "Pendidikan Fisika UNS",
-    "Hibah Jarpak",
-    "IoT",
-    "machine learning",
-  ],
-  authors: [{ name: DATA.name }],
+  description: SITUS.deskripsi,
+  keywords: SITUS.kataKunci,
+  authors: [{ name: SITUS.nama }],
   openGraph: {
-    title: `${DATA.name} · ${DATA.tagline}`,
-    description: DATA.description,
-    url: DATA.url,
-    siteName: DATA.name,
+    title: `${SITUS.nama} · ${DATA.tagline}`,
+    description: SITUS.deskripsi,
+    url: SITUS.url,
+    siteName: SITUS.nama,
     locale: "id_ID",
     type: "website",
   },

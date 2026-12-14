@@ -1,0 +1,6 @@
+# ── REFLEKSI 02 ──
+
+nomor = 02
+judul = Teknologi harus diuji, bukan diasumsikan
+isi = Kebiasaan menguji fungsional, keamanan, dan kinerja mengubah cara saya menilai pekerjaan sendiri. Sistem yang terlihat jalan di layar belum tentu siap dipakai orang lain. Yang membuatnya layak dipercaya adalah bukti pengujian.
+

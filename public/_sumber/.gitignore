@@ -1,0 +1,5 @@
+# Folder kerja sementara: taruh gambar mentah di sini.
+# Isinya tidak disimpan ke Git; jalankan scripts/pasang-gambar.py
+# untuk memotong dan memasangnya ke public/.
+*
+!.gitignore

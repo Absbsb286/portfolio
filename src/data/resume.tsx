@@ -113,26 +113,14 @@ export const DATA = {
         icon: Icons.email,
         navbar: true,
       },
-      LinkedIn: {
-        name: "LinkedIn",
-        // [ISI MANUAL] ganti dengan URL profil LinkedIn kamu
-        url: "https://www.linkedin.com/",
-        icon: Icons.linkedin,
-        navbar: true,
-      },
       GitHub: {
         name: "GitHub",
         url: "https://github.com/Absbsb286",
         icon: Icons.github,
         navbar: true,
       },
-      Instagram: {
-        name: "Instagram",
-        // [ISI MANUAL] ganti dengan akun Instagram kamu
-        url: "https://www.instagram.com/",
-        icon: Icons.globe,
-        navbar: false,
-      },
+      // Untuk menambah akun baru (mis. LinkedIn setelah dibuat), salin pola di atas:
+      //   LinkedIn: { name: "LinkedIn", url: "https://...", icon: Icons.linkedin, navbar: true },
     },
   },
 
@@ -164,7 +152,7 @@ export const DATA = {
     },
     {
       company: "Penanggung Jawab Modul Machine Learning",
-      href: "#",
+      href: "#karya",
       badges: ["Desain Pembelajaran"],
       location: "SMA Unggulan RUSHD, Sragen",
       title: "Modul 'From Sensors to Web Apps' untuk siswa Fase F",
@@ -188,7 +176,7 @@ export const DATA = {
     },
     {
       school: "SMA Unggulan RUSHD Sragen",
-      href: "#",
+      href: "#kegiatan",
       degree: "Mitra kegiatan asistensi mengajar (MBKM)",
       logoUrl: "/logo/rushd.png",
       start: "2026",

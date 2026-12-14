@@ -8,6 +8,14 @@ import Link from "next/link";
 import { useState } from "react";
 import Markdown from "react-markdown";
 
+/** Tautan internal (mulai dengan #) dibuka di tab yang sama, eksternal di tab baru. */
+function atributTautan(href?: string) {
+  const internal = !href || href.startsWith("#");
+  return internal
+    ? {}
+    : { target: "_blank", rel: "noopener noreferrer" };
+}
+
 function ProjectImage({ src, alt }: { src: string; alt: string }) {
   const [imageError, setImageError] = useState(false);
 
@@ -63,8 +71,7 @@ export function ProjectCard({
       <div className="relative shrink-0">
         <Link
           href={href || "#"}
-          target="_blank"
-          rel="noopener noreferrer"
+          {...atributTautan(href)}
           className="block"
         >
           {video ? (
@@ -88,8 +95,7 @@ export function ProjectCard({
               <Link
                 href={link.href}
                 key={idx}
-                target="_blank"
-                rel="noopener noreferrer"
+                {...atributTautan(link.href)}
                 onClick={(e) => e.stopPropagation()}
               >
                 <Badge
@@ -112,8 +118,7 @@ export function ProjectCard({
           </div>
           <Link
             href={href || "#"}
-            target="_blank"
-            rel="noopener noreferrer"
+            {...atributTautan(href)}
             className="text-muted-foreground hover:text-foreground transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2 rounded-sm"
             aria-label={`Open ${title}`}
           >

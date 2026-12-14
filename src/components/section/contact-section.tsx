@@ -2,9 +2,17 @@ import Link from "next/link";
 import { FlickeringGrid } from "@/components/magicui/flickering-grid";
 import { DATA } from "@/data/resume";
 
+/**
+ * Bagian kontak.
+ *
+ * Daftar tautan dibangun otomatis dari `DATA.contact.social`, sehingga
+ * menambah atau menghapus akun cukup dilakukan di file data — tidak perlu
+ * menyentuh komponen ini.
+ */
 export default function ContactSection() {
-  const kontak = Object.entries(DATA.contact.social).filter(
-    ([, social]) => social.navbar
+  // Hanya akun yang benar-benar punya URL valid yang ditampilkan.
+  const tautan = Object.entries(DATA.contact.social).filter(
+    ([, social]) => Boolean(social.url) && social.url !== "#"
   );
 
   return (
@@ -33,6 +41,7 @@ export default function ContactSection() {
           machine learning di sekolah.
         </p>
 
+        {/* Dua aksi utama */}
         <div className="flex flex-wrap items-center justify-center gap-2 pt-2">
           <Link
             href={`mailto:${DATA.contact.email}`}
@@ -50,6 +59,7 @@ export default function ContactSection() {
           </Link>
         </div>
 
+        {/* Email & tautan lain */}
         <div className="flex flex-wrap items-center justify-center gap-x-4 gap-y-2 pt-2 text-xs text-muted-foreground">
           <a
             href={`mailto:${DATA.contact.email}`}
@@ -57,26 +67,18 @@ export default function ContactSection() {
           >
             {DATA.contact.email}
           </a>
-          <a
-            href={DATA.contact.social.LinkedIn.url}
-            target="_blank"
-            rel="noopener noreferrer"
-            className="hover:text-foreground transition-colors underline-offset-4 hover:underline"
-          >
-            LinkedIn
-          </a>
-          <a
-            href={DATA.contact.social.GitHub.url}
-            target="_blank"
-            rel="noopener noreferrer"
-            className="hover:text-foreground transition-colors underline-offset-4 hover:underline"
-          >
-            GitHub
-          </a>
+          {tautan.map(([nama, social]) => (
+            <a
+              key={nama}
+              href={social.url}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="hover:text-foreground transition-colors underline-offset-4 hover:underline"
+            >
+              {social.name}
+            </a>
+          ))}
         </div>
-        <p className="text-[11px] text-muted-foreground">
-          {kontak.map(([nama]) => nama).join(" · ")}
-        </p>
       </div>
     </div>
   );

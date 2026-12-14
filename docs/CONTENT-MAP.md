@@ -15,6 +15,31 @@ Berikut lokasi setiap ketentuan di dalam website.
 | + | Refleksi akhir (pertanyaan penutup) | `#refleksi` blok terakhir | Ketentuan tugas |
 | + | Produk/karya nyata | `#karya` (4 kartu) | Smart Room, Modul ML, Modul IoT, Laporan |
 
+## Berkas sumber teks
+
+Setiap baris di atas punya berkas `.txt` sendiri di folder `content/`:
+
+| Bagian website | Berkas |
+|---|---|
+| `#hero` | `content/01-hero.txt` |
+| `#tentang` | `content/02-tentang.txt` |
+| `#brand` | `content/03-brand.txt` |
+| `#kekuatan` | `content/04-kekuatan/_bagian.txt` + 5 berkas bernomor |
+| `#bukti` | `content/05-bukti/_bagian.txt` + 5 berkas bernomor |
+| `#karya` | `content/06-karya/_bagian.txt` + 4 berkas bernomor |
+| `#kegiatan` | `content/07-kegiatan/_bagian.txt` + 8 berkas bernomor |
+| `#peran` | `content/08-peran/_bagian.txt` + 3 berkas bernomor |
+| `#keahlian` | `content/09-keahlian.txt` |
+| `#refleksi` | `content/10-refleksi/_bagian.txt`, 5 bernomor, `_akhir.txt` |
+| `#rencana` | `content/11-rencana/_bagian.txt` + 4 berkas bernomor |
+| `#pendidikan` | `content/12-pendidikan/_bagian.txt` + 2 berkas bernomor |
+| `#kontak` | `content/13-kontak.txt` |
+| Program & footer | `content/14-program.txt` |
+| Menu dock | `content/15-navigasi.txt` |
+| Judul tab browser | `content/00-situs.txt` |
+
+Panduan lengkap: `docs/CARA-MENGUBAH-KONTEN.md`.
+
 ## Format bukti S→T→D→B
 
 Setiap bukti pada `#bukti` memuat tiga baris wajib:

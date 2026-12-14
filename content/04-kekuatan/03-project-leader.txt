@@ -1,0 +1,11 @@
+# ── KEKUATAN 03: Project Leader ──
+# gambar = kode berkas di public/gambar (contoh: S01 berarti public/gambar/S01.jpg)
+
+nomor = 03
+judul = Project Leader
+tag = Kepemimpinan
+ringkas = Menjaga delapan program kerja tetap selaras dan selesai.
+isi = Memimpin tim lima mahasiswa selama lima bulan. Saya menetapkan penanggung jawab tiap kegiatan, menyusun jadwal, memantau capaian luaran, dan menjaga komunikasi dengan sekolah mitra serta dosen pembimbing.
+bukti = Terbukti dari seluruh program yang terlaksana dan luaran utama yang tercapai penuh.
+gambar = S03
+

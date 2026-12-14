@@ -1,0 +1,6 @@
+# ── REFLEKSI 05 ──
+
+nomor = 05
+judul = Yang harus terus saya tingkatkan
+isi = Ada tiga hal yang sedang saya latih. Pertama, menyampaikan gagasan teknis secara lisan di depan forum. Kedua, mengambil keputusan lebih cepat saat tim menemui jalan buntu. Ketiga, menulis dokumentasi yang tetap terbaca oleh orang yang tidak terlibat langsung.
+

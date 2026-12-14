@@ -1,8 +1,11 @@
 #!/usr/bin/env python3
 """
-Pasang gambar portfolio: potong, kompres, dan simpan ke public/.
+Pasang gambar portfolio: potong, kompres, dan simpan ke public/gambar/.
 Jalankan:  python3 scripts/pasang-gambar.py
 Butuh   :  pip install --break-system-packages pillow
+
+Berkas sumber boleh bernama kode (P01.jpg, S01.jpg, G03.jpg) atau nama panjang
+(profil.jpg, kekuatan-1.jpg, kegiatan-3.jpg). Keduanya dikenali.
 """
 
 import sys
@@ -15,33 +18,33 @@ except ImportError:
 
 AKAR = Path(__file__).resolve().parent.parent
 SUMBER = AKAR / "public" / "_sumber"
-TUJUAN = AKAR / "public"
+TUJUAN = AKAR / "public" / "gambar"
 
-# nama tujuan -> (lebar, tinggi, batas_kb, cara_potong)
+# kode berkas -> (lebar, tinggi, batas_kb, cara_potong, nama panjang)
 #   cara_potong: "potong"  = isi penuh lalu crop tengah (untuk foto/tangkapan layar)
 #                "pas"      = muat seluruh gambar, sisa diberi latar (untuk sampul/logo)
 SPESIFIKASI = {
-    "profil.jpg":                 (400,  400, 200, "potong"),
-    "logo/uns.png":               (200,  200,  50, "pas"),
-    "logo/rushd.png":             (200,  200,  50, "pas"),
-    "logo/jarpak.png":            (200,  200,  50, "pas"),
-    "karya/smart-room.jpg":       (1200, 750, 300, "potong"),
-    "karya/modul-ml.jpg":         (1200, 750, 300, "potong"),
-    "karya/modul-iot.jpg":        (1200, 750, 300, "potong"),
-    "karya/analisis-media.jpg":   (1200, 750, 300, "potong"),
-    "kekuatan/kekuatan-1.jpg":    (900,  600, 250, "potong"),
-    "kekuatan/kekuatan-2.jpg":    (900,  600, 250, "potong"),
-    "kekuatan/kekuatan-3.jpg":    (900,  600, 250, "potong"),
-    "kekuatan/kekuatan-4.jpg":    (900,  600, 250, "potong"),
-    "kekuatan/kekuatan-5.jpg":    (900,  600, 250, "potong"),
-    "kegiatan/kegiatan-1.jpg":    (800,  500, 250, "potong"),
-    "kegiatan/kegiatan-2.jpg":    (800,  500, 250, "potong"),
-    "kegiatan/kegiatan-3.jpg":    (800,  500, 250, "potong"),
-    "kegiatan/kegiatan-4.jpg":    (800,  500, 250, "potong"),
-    "kegiatan/kegiatan-5.jpg":    (800,  500, 250, "potong"),
-    "kegiatan/kegiatan-6.jpg":    (800,  500, 250, "potong"),
-    "kegiatan/kegiatan-7.jpg":    (800   , 500, 250, "potong"),
-    "kegiatan/kegiatan-8.jpg":    (800,  500, 250, "potong"),
+    "P01.jpg": (400,  400, 200, "potong", "profil"),
+    "L01.png": (200,  200,  50, "pas",    "logo/uns"),
+    "L02.png": (200,  200,  50, "pas",    "logo/rushd"),
+    "L03.png": (200,  200,  50, "pas",    "logo/jarpak"),
+    "K01.jpg": (1200, 750, 300, "potong", "karya/smart-room"),
+    "K02.jpg": (1200, 750, 300, "potong", "karya/modul-ml"),
+    "K03.jpg": (1200, 750, 300, "potong", "karya/modul-iot"),
+    "K04.jpg": (1200, 750, 300, "potong", "karya/analisis-media"),
+    "S01.jpg": (900,  600, 250, "potong", "kekuatan/kekuatan-1"),
+    "S02.jpg": (900,  600, 250, "potong", "kekuatan/kekuatan-2"),
+    "S03.jpg": (900,  600, 250, "potong", "kekuatan/kekuatan-3"),
+    "S04.jpg": (900,  600, 250, "potong", "kekuatan/kekuatan-4"),
+    "S05.jpg": (900,  600, 250, "potong", "kekuatan/kekuatan-5"),
+    "G01.jpg": (800,  500, 250, "potong", "kegiatan/kegiatan-1"),
+    "G02.jpg": (800,  500, 250, "potong", "kegiatan/kegiatan-2"),
+    "G03.jpg": (800,  500, 250, "potong", "kegiatan/kegiatan-3"),
+    "G04.jpg": (800,  500, 250, "potong", "kegiatan/kegiatan-4"),
+    "G05.jpg": (800,  500, 250, "potong", "kegiatan/kegiatan-5"),
+    "G06.jpg": (800,  500, 250, "potong", "kegiatan/kegiatan-6"),
+    "G07.jpg": (800,  500, 250, "potong", "kegiatan/kegiatan-7"),
+    "G08.jpg": (800,  500, 250, "potong", "kegiatan/kegiatan-8"),
 }
 
 
@@ -84,11 +87,11 @@ def simpan(gambar, jalur, batas_kb, transparan=False):
     return jalur.stat().st_size
 
 
-def cari_sumber(nama_tujuan):
-    """Cari berkas sumber dengan nama sama, ekstensi apa pun."""
-    dasar = Path(nama_tujuan).stem
+def cari_sumber(kode, nama_panjang):
+    """Cari berkas sumber berdasarkan kode (P01) atau nama panjang (profil)."""
+    calon_nama = {kode.lower(), Path(nama_panjang).name.lower()}
     for calon in SUMBER.rglob("*"):
-        if calon.is_file() and calon.stem.lower() == dasar.lower():
+        if calon.is_file() and calon.stem.lower() in calon_nama:
             return calon
     return None
 
@@ -101,8 +104,8 @@ def utama():
         return
 
     berhasil, gagal = [], []
-    for nama, (lebar, tinggi, batas_kb, cara) in SPESIFIKASI.items():
-        sumber = cari_sumber(nama)
+    for nama, (lebar, tinggi, batas_kb, cara, nama_panjang) in SPESIFIKASI.items():
+        sumber = cari_sumber(Path(nama).stem, nama_panjang)
         if sumber is None:
             gagal.append((nama, "berkas sumber tidak ditemukan"))
             continue
@@ -127,12 +130,12 @@ def utama():
     print(f"  BERHASIL: {len(berhasil)} dari {len(SPESIFIKASI)}")
     print("=" * 66)
     for nama, asal, ukuran in berhasil:
-        print(f"  OK     {nama:<28} <- {asal}  ({ukuran})")
+        print(f"  OK     {nama:<10} <- {asal}  ({ukuran})")
 
     if gagal:
         print(f"\n  BELUM ADA: {len(gagal)}")
         for nama, alasan in gagal:
-            print(f"  -      {nama:<28} {alasan}")
+            print(f"  -      {nama:<10} {alasan}")
 
     print(f"\n  Selanjutnya: npm run build   lalu   git add -A")
 

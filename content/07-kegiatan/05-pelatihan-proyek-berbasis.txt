@@ -1,0 +1,11 @@
+# ── KEGIATAN 05: Pelatihan Proyek Berbasis IoT ──
+# saya = ya bila kegiatan ini Anda pimpin langsung, tidak bila bukan.
+
+nomor = 05
+judul = Pelatihan Proyek Berbasis IoT
+tanggal = 13 sampai 30 Oktober 2026
+pj = Sahlani Alifia Majid
+saya = tidak
+deskripsi = Siswa merancang sistem pemantauan lingkungan sendiri sebagai proyek berbasis IoT.
+gambar = G05
+

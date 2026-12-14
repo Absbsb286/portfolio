@@ -18,6 +18,18 @@ Aturan kerja untuk AI coding agent di project ini.
 - Package manager: npm
 - Hosting: Vercel (gratis)
 
+## Sumber konten
+
+- Seluruh teks website dibaca dari `content/**/*.txt` oleh `src/data/index.ts`
+  (lewat `src/data/konten.ts`). Jangan menanam teks yang tampil di layar
+  langsung di komponen; tambahkan dulu kuncinya di berkas `content/` yang sesuai.
+- Gambar dibaca dari `public/gambar/` lewat kode pendek oleh `src/data/gambar.ts`.
+  Jangan menulis path gambar langsung di komponen atau di berkas konten.
+- Komponen `"use client"` tidak boleh mengimpor `@/data` karena modul itu memakai
+  `node:fs`. Kirim data lewat props dari server component.
+- Halaman bersifat statis (`○ Static`). Perubahan `.txt` terlihat saat dev tanpa
+  restart karena `src/data/index.ts` memeriksa waktu ubah berkas.
+
 ## Dokumentasi Next.js
 
 Project ini memakai Next.js 16. Sebelum memakai API atau konfigurasi Next.js, baca dokumentasi yang sesuai di `node_modules/next/dist/docs/` setelah `npm install`. Jangan mengandalkan pola dari Next.js versi lama.

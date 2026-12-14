@@ -1,0 +1,11 @@
+# ── KEGIATAN 02: Pembinaan Rutin Integrasi Mikrokontroler, Sensor, dan IoT ──
+# saya = ya bila kegiatan ini Anda pimpin langsung, tidak bila bukan.
+
+nomor = 02
+judul = Pembinaan Rutin Integrasi Mikrokontroler, Sensor, dan IoT
+tanggal = 25 September sampai 20 November 2026
+pj = Naufal Rafi Radhiansyah
+saya = tidak
+deskripsi = Pendampingan rutin tiga hari dalam sepekan, mencakup prinsip kerja mikrokontroler, pemrograman, dan integrasi sensor.
+gambar = G02
+

@@ -1,0 +1,6 @@
+# ── JUDUL BAGIAN RENCANA ───────────────────────────────────────────────
+
+label = Rencana
+judul = Rencana Pengembangan Brand
+intro = Langkah berikutnya agar citra diri sebagai calon guru yang membangun infrastruktur pembelajaran tetap tumbuh.
+

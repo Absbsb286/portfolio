@@ -1,0 +1,11 @@
+# ── KARYA 01: Situs Web Smart Room ──
+# teknologi dipisah dengan tanda | (pipa). Gambar boleh berisi kode seperti K01.
+
+judul = Situs Web Smart Room
+tanggal = Sep sampai Okt 2026
+deskripsi = Pemantauan suhu, kelembapan, gas, kebisingan, dan gerakan secara waktu nyata, dilengkapi kendali perangkat ruangan, rekomendasi pengawatan, dan pembuatan kode otomatis.
+teknologi = Next.js | TypeScript | Tailwind | Supabase | MQTT | Socket.IO
+tujuan = #kegiatan
+gambar = K01
+
+

@@ -1,0 +1,8 @@
+# ── BUKTI 01: Technology System Builder ──
+
+judul = Membangun acuan proyek IoT yang belum ada di sekolah mitra
+brand = Technology System Builder
+situasi = Siswa diminta membuat proyek berbasis mikrokontroler, tetapi sekolah belum memiliki contoh sistem nyata yang bisa ditiru.
+tindakan = Merancang dan membangun situs Smart Room terintegrasi sensor dan IoT, lengkap dengan pemantauan waktu nyata, kendali perangkat, rekomendasi pengawatan, dan kode otomatis.
+dampak = Situs selesai dan diluncurkan, lalu dijadikan acuan siswa dalam menyusun proyek mikrokontroler mereka sendiri.
+

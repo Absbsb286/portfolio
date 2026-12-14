@@ -1,0 +1,6 @@
+# ── REFLEKSI 03 ──
+
+nomor = 03
+judul = Kendala lapangan tidak boleh menurunkan target
+isi = Sensor rusak, jaringan tidak stabil, dan waktu terbatas adalah kondisi nyata di sekolah. Saya berlatih mencari jalan lain lewat penggantian perangkat, pemindahan lokasi, atau penyesuaian materi, tanpa mengubah luaran yang sudah dijanjikan.
+

@@ -1,0 +1,9 @@
+# ── PERAN 03: Penanggung Jawab Modul Machine Learning ──
+
+jabatan = Penanggung Jawab Modul Machine Learning
+judul = Modul 'From Sensors to Web Apps' untuk siswa Fase F
+mulai = Oktober 2026
+selesai = November 2026
+deskripsi = Menyusun modul 7 bab dengan alokasi 32 jam pelajaran untuk kelas XI dan XII. Materi dimulai dari data sensor, pengolahan dengan Python dan Google Colab, regresi linear, klasifikasi, hingga penerapan model ke aplikasi web. Setiap bab dilengkapi tujuan pembelajaran, analogi sehari-hari, contoh perhitungan, praktikum, cek pemahaman, dan rangkuman.
+logo = L03
+

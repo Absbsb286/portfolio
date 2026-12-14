@@ -1,0 +1,27 @@
+# ── PERSONAL BRAND STATEMENT ───────────────────────────────────────────
+
+judul = Personal Brand Statement
+statement = Saya ingin dikenal sebagai calon guru fisika yang membangun infrastruktur pembelajaran digital. Saya merancang sistem, menyusun modul, dan memimpin tim agar teknologi benar-benar sampai ke tangan siswa.
+paragraf = Sensor yang membaca suhu ruang kelas tidak berguna kalau siswa tidak tahu cara memaknainya. Modul yang rapi tidak berguna kalau tidak pernah dipakai. Karena itu setiap pekerjaan saya tutup dengan pertanyaan yang sama. Apakah ini membuat siswa lebih mampu berpikir dan memecahkan masalah?
+pembeda = Yang membedakan saya adalah cara kerja ini. Saya membangun, menguji, lalu mempertanggungjawabkannya bersama tim.
+label_nilai = Nilai yang ingin saya tunjukkan
+label_kompetensi = Kompetensi yang ditonjolkan
+
+[nilai.1]
+judul = Bagi siswa
+isi = Siswa harus memegang alatnya sendiri, bukan menonton dari belakang.
+
+[nilai.2]
+judul = Bagi guru pamong
+isi = Setiap program punya panduan dan bukti, sehingga mudah dilanjutkan.
+
+[nilai.3]
+judul = Bagi warga sekolah
+isi = Inovasi harus meninggalkan sistem yang tetap berjalan setelah kami selesai.
+
+[kompetensi]
+- Perancangan sistem IoT & web
+- Pengembangan modul ajar
+- Kepemimpinan proyek
+- Dokumentasi & pengujian
+

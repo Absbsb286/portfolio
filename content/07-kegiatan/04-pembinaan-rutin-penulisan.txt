@@ -1,0 +1,11 @@
+# ── KEGIATAN 04: Pembinaan Rutin Penulisan Ilmiah ──
+# saya = ya bila kegiatan ini Anda pimpin langsung, tidak bila bukan.
+
+nomor = 04
+judul = Pembinaan Rutin Penulisan Ilmiah
+tanggal = 2 Oktober sampai 20 November 2026
+pj = Wardah Aulia
+saya = tidak
+deskripsi = Melatih siswa menelusuri literatur, menelaah kritis, mengelola referensi, dan menyusun esai ilmiah.
+gambar = G04
+

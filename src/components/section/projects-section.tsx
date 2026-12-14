@@ -1,6 +1,6 @@
 import BlurFade from "@/components/magicui/blur-fade";
 import { ProjectCard } from "@/components/project-card";
-import { DATA } from "@/data/resume";
+import { DATA, TEKS } from "@/data";
 
 const BLUR_FADE_DELAY = 0.04;
 
@@ -15,7 +15,7 @@ export default function ProjectsSection() {
 
                         />
                         <div className="border bg-primary z-10 rounded-xl px-4 py-1">
-                            <span className="text-background text-sm font-medium">Karya &amp; Produk</span>
+                            <span className="text-background text-sm font-medium">{TEKS.karya.label}</span>
                         </div>
                         <div
                             className="flex-1 h-px bg-linear-to-l from-transparent from-5% via-border via-95% to-transparent"
@@ -23,10 +23,9 @@ export default function ProjectsSection() {
                         />
                     </div>
                     <div className="flex flex-col gap-y-3 items-center justify-center">
-                        <h2 className="text-3xl font-bold tracking-tighter sm:text-4xl">Produk yang Saya Bangun</h2>
+                        <h2 className="text-3xl font-bold tracking-tighter sm:text-4xl">{TEKS.karya.judul}</h2>
                         <p className="text-muted-foreground md:text-lg/relaxed lg:text-base/relaxed xl:text-lg/relaxed text-balance text-center">
-                            Empat produk yang lahir dari kegiatan Hibah Jarpak 2652 dan
-dipakai di sekolah mitra.
+                            {TEKS.karya.intro}
                         </p>
                     </div>
                 </div>

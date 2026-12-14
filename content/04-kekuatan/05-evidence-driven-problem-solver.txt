@@ -1,0 +1,11 @@
+# ── KEKUATAN 05: Evidence-driven Problem Solver ──
+# gambar = kode berkas di public/gambar (contoh: S01 berarti public/gambar/S01.jpg)
+
+nomor = 05
+judul = Evidence-driven Problem Solver
+tag = Berbasis bukti
+ringkas = Membuktikan kualitas dengan pengujian, bukan dengan klaim.
+isi = Menjalankan pengujian fungsional, pengujian keamanan, serta pengujian kinerja dan keandalan, lalu mendokumentasikan hasilnya. Ketika kendala muncul, misalnya sensor rusak, jaringan tidak stabil, atau siswa kesulitan perangkat lunak referensi, solusi dicari dan dicatat, bukan dihindari.
+bukti = Terbukti dari bab hasil pengujian pada laporan produk Smart Room.
+gambar = S05
+

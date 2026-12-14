@@ -1,4 +1,4 @@
-import { DATA } from "@/data/resume";
+import { DATA, TEKS } from "@/data";
 import BlurFade from "@/components/magicui/blur-fade";
 import { Badge } from "@/components/ui/badge";
 
@@ -9,7 +9,7 @@ export default function BrandSection() {
     <section id="brand" className="scroll-mt-24">
       <div className="flex min-h-0 flex-col gap-y-6">
         <BlurFade delay={DELAY * 2}>
-          <h2 className="text-xl font-bold">Personal Brand Statement</h2>
+          <h2 className="text-xl font-bold">{DATA.brand.judul}</h2>
         </BlurFade>
 
         <BlurFade delay={DELAY * 3}>
@@ -30,7 +30,7 @@ export default function BrandSection() {
             {/* Nilai yang ingin ditunjukkan */}
             <div className="flex flex-col gap-3 border-t border-border pt-5">
               <p className="text-xs font-semibold uppercase tracking-wide text-muted-foreground">
-                Nilai yang ingin saya tunjukkan
+                {TEKS.brand.labelNilai}
               </p>
               <div className="grid gap-3 sm:grid-cols-3">
                 {DATA.brand.nilai.map((n) => (
@@ -44,10 +44,10 @@ export default function BrandSection() {
               </div>
             </div>
 
-            {/* Kompetensi yang ditonjolkan */}
+            {/* {TEKS.brand.labelKompetensi} */}
             <div className="flex flex-col gap-2 border-t border-border pt-5">
               <p className="text-xs font-semibold uppercase tracking-wide text-muted-foreground">
-                Kompetensi yang ditonjolkan
+                {TEKS.brand.labelKompetensi}
               </p>
               <div className="flex flex-wrap gap-1.5">
                 {DATA.brand.kompetensi.map((k) => (

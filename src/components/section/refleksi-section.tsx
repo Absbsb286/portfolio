@@ -1,4 +1,4 @@
-import { DATA } from "@/data/resume";
+import { DATA, TEKS } from "@/data";
 import BlurFade from "@/components/magicui/blur-fade";
 
 const DELAY = 0.04;
@@ -11,17 +11,16 @@ export default function RefleksiSection() {
           <div className="flex items-center w-full">
             <div className="flex-1 h-px bg-linear-to-r from-transparent from-5% via-border via-95% to-transparent" />
             <div className="border bg-primary z-10 rounded-xl px-4 py-1">
-              <span className="text-background text-sm font-medium">Refleksi</span>
+              <span className="text-background text-sm font-medium">{TEKS.refleksi.label}</span>
             </div>
             <div className="flex-1 h-px bg-linear-to-l from-transparent from-5% via-border via-95% to-transparent" />
           </div>
           <div className="flex flex-col gap-y-3 items-center justify-center">
             <h2 className="text-3xl font-bold tracking-tighter sm:text-4xl text-center">
-              Refleksi Perkembangan Diri
+              {TEKS.refleksi.judul}
             </h2>
             <p className="text-muted-foreground md:text-lg/relaxed lg:text-base/relaxed xl:text-lg/relaxed text-balance text-center max-w-2xl">
-              Apa yang berubah selama lima bulan mendampingi siswa dan memimpin
-              tim, termasuk hal yang masih perlu saya perbaiki.
+              {TEKS.refleksi.intro}
             </p>
           </div>
         </div>
@@ -50,7 +49,7 @@ export default function RefleksiSection() {
         <BlurFade delay={DELAY * 8}>
           <div className="border border-border rounded-xl bg-card p-6 sm:p-8 flex flex-col gap-4">
             <p className="text-xs font-semibold uppercase tracking-wide text-muted-foreground">
-              Refleksi Akhir
+              {TEKS.refleksi.labelAkhir}
             </p>
             <p className="text-base sm:text-lg font-medium leading-snug">
               “{DATA.refleksiAkhir.pertanyaan}”

@@ -1,0 +1,8 @@
+# ── BUKTI 04: Complexity Simplifier ──
+
+judul = Merancang antarmuka yang bisa dipakai tanpa latar belakang teknis
+brand = Complexity Simplifier
+situasi = Konfigurasi sensor dan perangkat terlalu rumit jika siswa harus menulis kode dari awal.
+tindakan = Merancang alur terpandu empat langkah, pengaturan ambang batas, dan alur uji coba pada situs.
+dampak = Siswa dapat merancang sistem pemantauan sederhana sendiri, dan alur kerjanya terdokumentasi dengan jelas.
+

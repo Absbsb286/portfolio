@@ -1,6 +1,6 @@
 import Link from "next/link";
 import { FlickeringGrid } from "@/components/magicui/flickering-grid";
-import { DATA } from "@/data/resume";
+import { DATA, TEKS } from "@/data";
 
 /**
  * Bagian kontak.
@@ -18,7 +18,7 @@ export default function ContactSection() {
   return (
     <div className="border rounded-xl p-8 sm:p-10 relative">
       <div className="absolute -top-4 border bg-primary z-10 rounded-xl px-4 py-1 left-1/2 -translate-x-1/2">
-        <span className="text-background text-sm font-medium">Kontak</span>
+        <span className="text-background text-sm font-medium">{TEKS.kontak.label}</span>
       </div>
       <div className="absolute inset-0 top-0 left-0 right-0 h-1/2 rounded-xl overflow-hidden">
         <FlickeringGrid
@@ -33,12 +33,10 @@ export default function ContactSection() {
       </div>
       <div className="relative flex flex-col items-center gap-4 text-center">
         <h2 className="text-2xl sm:text-4xl font-bold tracking-tighter">
-          Mari Berdiskusi
+          {TEKS.kontak.judul}
         </h2>
         <p className="mx-auto max-w-lg text-muted-foreground text-balance text-sm sm:text-base">
-          Terbuka untuk diskusi mengenai pembelajaran fisika berbasis teknologi,
-          pengembangan media pembelajaran, maupun kolaborasi proyek IoT dan
-          machine learning di sekolah.
+          {TEKS.kontak.isi}
         </p>
 
         {/* Dua aksi utama */}
@@ -47,7 +45,7 @@ export default function ContactSection() {
             href={`mailto:${DATA.contact.email}`}
             className="inline-flex h-9 items-center rounded-lg bg-primary px-4 text-sm font-medium text-primary-foreground hover:bg-primary/90 transition-colors"
           >
-            Kirim Email
+            {TEKS.kontak.tombolEmail}
           </Link>
           <Link
             href={`https://wa.me/${DATA.contact.tel.replace("+", "")}`}
@@ -55,7 +53,7 @@ export default function ContactSection() {
             rel="noopener noreferrer"
             className="inline-flex h-9 items-center rounded-lg border border-border px-4 text-sm font-medium hover:bg-muted transition-colors"
           >
-            WhatsApp
+            {TEKS.kontak.tombolWhatsapp}
           </Link>
         </div>
 

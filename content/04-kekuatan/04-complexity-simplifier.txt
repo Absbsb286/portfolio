@@ -1,0 +1,11 @@
+# ── KEKUATAN 04: Complexity Simplifier ──
+# gambar = kode berkas di public/gambar (contoh: S01 berarti public/gambar/S01.jpg)
+
+nomor = 04
+judul = Complexity Simplifier
+tag = UX untuk pendidikan
+ringkas = Merancang antarmuka agar teknologi rumit tetap bisa dipakai siswa.
+isi = Menerjemahkan konfigurasi sensor dan perangkat menjadi alur empat langkah terpandu, termasuk pengaturan ambang batas dan uji coba. Hasilnya, siswa SMA bisa merancang sistem pemantauannya sendiri tanpa menulis kode dari nol.
+bukti = Terbukti dari alur wizard, ambang batas, dan uji coba yang terdokumentasi.
+gambar = S04
+

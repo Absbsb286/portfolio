@@ -1,0 +1,8 @@
+# ── BUKTI 03: Project Leader ──
+
+judul = Menjaga delapan program kerja tetap berjalan dalam lima bulan
+brand = Project Leader
+situasi = Delapan kegiatan dengan penanggung jawab berbeda, lima anggota tim, dan target luaran yang harus terlacak.
+tindakan = Menyusun pembagian penanggung jawab, jadwal pelaksanaan, serta memantau capaian setiap luaran secara berkala.
+dampak = Seluruh program terlaksana sesuai jadwal dan luaran utama tercapai penuh, tanpa ada kegiatan yang tertinggal.
+

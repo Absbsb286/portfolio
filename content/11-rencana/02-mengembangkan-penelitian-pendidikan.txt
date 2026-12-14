@@ -1,0 +1,7 @@
+# ── RENCANA 02 ──
+
+nomor = 02
+judul = Mengembangkan penelitian pendidikan
+isi = Menyusun instrumen evaluasi dan mengukur dampak media pembelajaran terhadap pemahaman siswa, dan tidak berhenti pada penilaian kelayakan produk.
+target = Sasarannya satu artikel ilmiah terpublikasi.
+

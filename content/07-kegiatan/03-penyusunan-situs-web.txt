@@ -1,0 +1,11 @@
+# ── KEGIATAN 03: Penyusunan Situs Web Smart Room ──
+# saya = ya bila kegiatan ini Anda pimpin langsung, tidak bila bukan.
+
+nomor = 03
+judul = Penyusunan Situs Web Smart Room
+tanggal = 25 September sampai 26 Oktober 2026
+pj = Abdul Fattah Nagata Jaya Negara
+saya = ya
+deskripsi = Membangun program percontohan IoT untuk pemantauan ruangan, kendali perangkat, dan kode otomatis.
+gambar = G03
+

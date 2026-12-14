@@ -1,0 +1,45 @@
+CARA MENGUBAH ISI WEBSITE
+=========================
+
+Semua teks website diambil dari berkas .txt di folder ini.
+Satu berkas untuk satu bagian halaman. Nama berkas sudah bernomor
+sesuai urutan bagian di halaman.
+
+ATURAN MENULIS
+--------------
+  - Baris diawali # adalah komentar, tidak tampil di website.
+  - Isian ditulis:  kunci = nilai
+  - Judul bagian memakai kurung siku:  [nama.bagian]
+  - Daftar berpoin memakai tanda minus:  - isi
+  - Tanda = hanya dipakai sebagai pemisah. Jangan pakai = di dalam teks.
+
+MENGUBAH TEKS
+-------------
+  Buka berkasnya, ubah teks setelah tanda =, lalu simpan.
+  Selesai. Tidak perlu menyentuh kode apa pun.
+
+  Contoh: buka 04-kekuatan/01-technology-system-builder.txt
+          ubah baris  judul = Technology System Builder
+          menjadi     judul = Nama Baru Anda
+
+MENAMBAH KARTU
+--------------
+  Salin berkas bernomor yang sudah ada, beri nomor berikutnya,
+  lalu ubah isinya. Urutan tampil mengikuti nomor di awal nama.
+
+MENGHAPUS KARTU
+---------------
+  Hapus berkasnya. Kartu hilang dari halaman.
+
+MENGGANTI GAMBAR
+----------------
+  Gambar ada di folder public/gambar, dinamai kode pendek:
+    P01 foto profil        L01-L03 logo
+    K01-K04 kartu karya    S01-S05 foto kekuatan
+    G01-G08 foto kegiatan
+  Timpa berkas dengan kode yang sama, lalu simpan.
+
+Berkas _bagian.txt berisi judul dan kalimat pengantar tiap bagian.
+Berkas yang namanya diawali garis bawah tidak dianggap kartu.
+
+Panduan lengkap: docs/CARA-MENGUBAH-KONTEN.md

@@ -1,0 +1,11 @@
+# ── KEKUATAN 02: Instructional Designer ──
+# gambar = kode berkas di public/gambar (contoh: S01 berarti public/gambar/S01.jpg)
+
+nomor = 02
+judul = Instructional Designer
+tag = Desain pembelajaran
+ringkas = Menyusun bahan ajar yang bisa dipakai tanpa prasyarat teknis.
+isi = Menyusun modul machine learning 7 bab / 32 jam pelajaran dengan analogi sehari-hari, kode pendek berkomentar, dan dua jalur praktikum (perangkat nyata atau data contoh). Turut menyusun modul mikrokontroler, sensor, dan IoT yang telah divalidasi sebelum digunakan.
+bukti = Terbukti dari modul From Sensors to Web Apps yang siap dipakai lintas mata pelajaran.
+gambar = S02
+

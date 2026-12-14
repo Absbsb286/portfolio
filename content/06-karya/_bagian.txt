@@ -1,0 +1,6 @@
+# ── JUDUL BAGIAN KARYA ─────────────────────────────────────────────────
+
+label = Karya & Produk
+judul = Produk yang Saya Bangun
+intro = Empat produk yang lahir dari kegiatan Hibah Jarpak 2652 dan dipakai di sekolah mitra.
+

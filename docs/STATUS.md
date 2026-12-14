@@ -17,7 +17,7 @@ Catatan progres project portfolio.
 
 ## Sedang dikerjakan
 
-- Memilih template portfolio dari GitHub
+- Memilih template portfolio dari GitHub (shortlist di `docs/TEMPLATES.md`)
 
 ## Berikutnya
 

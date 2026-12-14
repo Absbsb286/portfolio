@@ -14,6 +14,7 @@ Catatan progres project portfolio.
 - [x] README, AGENTS.md, dan docs ditulis ulang untuk portfolio
 - [x] Riwayat Git direset menjadi satu commit awal
 - [x] Repo GitHub diganti nama menjadi `portfolio`
+- [x] **Riset template** — shortlist dan alasan pemilihan dicatat di `docs/TEMPLATES.md`
 
 ## Sedang dikerjakan
 
@@ -36,3 +37,11 @@ Catatan progres project portfolio.
 |---|---|---|
 | 2026-12-14 | Reset total repo dan riwayat Git | Memulai website portfolio dari nol |
 | 2026-12-14 | Stack tetap Next.js 16 + TypeScript + Tailwind | Scaffold sudah terpasang dan cocok untuk Vercel |
+
+## Catatan rujukan template
+
+Riset awal template ada di `docs/TEMPLATES.md`. Keputusan akhir jatuh pada
+**Magic UI Portfolio (dillionverma/portfolio, MIT)** karena:
+stack identik dengan repo ini (Next 16 + Tailwind 4), tidak membutuhkan backend,
+build terbukti lolos, dan lisensi MIT lebih longgar dibanding Magic Portfolio
+(CC BY-NC 4.0) yang membatasi penggunaan komersial.

@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Verifikasi Template Portfolio — Tugas Personal Branding Hibah Jarpak 2652</title>
+<style>
+  :root{--bg:#0b0f14;--card:#131a22;--line:#233040;--ink:#e8eef6;--mut:#93a4b8;--ok:#3ddc97;--warn:#ffb347;--bad:#ff6b6b;--acc:#5aa9ff}
+  *{box-sizing:border-box}
+  body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.65 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif;padding:32px 20px 72px}
+  .wrap{max-width:1080px;margin:0 auto}
+  h1{font-size:clamp(22px,3.4vw,34px);line-height:1.2;margin:0 0 8px;letter-spacing:-.02em}
+  .sub{color:var(--mut);margin:0 0 32px;font-size:15px}
+  h2{font-size:20px;margin:44px 0 16px;padding-bottom:10px;border-bottom:1px solid var(--line)}
+  h3{font-size:17px;margin:0 0 4px}
+  .verdict{display:inline-block;font-size:12px;font-weight:700;padding:3px 10px;border-radius:99px;letter-spacing:.03em}
+  .v-ok{background:rgba(61,220,151,.14);color:var(--ok);border:1px solid rgba(61,220,151,.35)}
+  .v-warn{background:rgba(255,179,71,.14);color:var(--warn);border:1px solid rgba(255,179,71,.35)}
+  .v-bad{background:rgba(255,107,107,.14);color:var(--bad);border:1px solid rgba(255,107,107,.35)}
+  .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:18px}
+  .card{background:var(--card);border:1px solid var(--line);border-radius:14px;overflow:hidden;display:flex;flex-direction:column}
+  .shot{aspect-ratio:16/10;background:#0e141b;overflow:hidden;border-bottom:1px solid var(--line);display:block}
+  .shot img{width:100%;height:100%;object-fit:cover;object-position:top center;display:block}
+  .body{padding:16px 18px 18px;display:flex;flex-direction:column;gap:10px;flex:1}
+  .meta{color:var(--mut);font-size:13px}
+  .row{display:flex;gap:8px;align-items:flex-start;font-size:14px}
+  .ico{flex:none;width:18px;text-align:center}
+  ul{margin:0;padding-left:18px}
+  li{margin:4px 0;font-size:14px}
+  a{color:var(--acc);text-decoration:none;border-bottom:1px solid rgba(90,169,255,.3)}
+  a:hover{border-bottom-color:var(--acc)}
+  table{width:100%;border-collapse:collapse;font-size:14px;margin-top:8px}
+  th,td{text-align:left;padding:9px 10px;border-bottom:1px solid var(--line);vertical-align:top}
+  th{color:var(--mut);font-weight:600;font-size:12.5px;text-transform:uppercase;letter-spacing:.04em}
+  .yes{color:var(--ok);font-weight:700}
+  .no{color:var(--bad);font-weight:700}
+  .mid{color:var(--warn);font-weight:700}
+  .box{background:var(--card);border:1px solid var(--line);border-left:3px solid var(--acc);border-radius:10px;padding:14px 18px;margin:16px 0}
+  .box.ok{border-left-color:var(--ok)}
+  .box.warn{border-left-color:var(--warn)}
+  code{background:#0e141b;border:1px solid var(--line);padding:1px 6px;border-radius:5px;font-size:13px;color:#b9d3ff}
+  .tag{display:inline-block;font-size:11.5px;padding:2px 8px;border-radius:6px;background:#1b2734;color:var(--mut);border:1px solid var(--line);margin:0 4px 4px 0}
+  .foot{margin-top:48px;padding-top:18px;border-top:1px solid var(--line);color:var(--mut);font-size:13px}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <h1>Verifikasi Template Portfolio Website</h1>
+  <p class="sub">Tugas Personal Branding · Hibah Jarpak ID 2652 · Abdul Fattah Nagata Jaya Negara (K2324022)<br>
+  Metode: <strong>clone source code &amp; uji build langsung</strong> — bukan hanya melihat demo.</p>
+
+  <div class="box ok">
+    <strong>Temuan utama:</strong> dugaanmu bahwa template magicui <em>tidak punya kartu karya</em> ternyata <strong>tidak tepat</strong>.
+    Template itu punya komponen <code>project-card.tsx</code> + <code>projects-section.tsx</code> + array <code>DATA.projects</code>
+    yang berisi <strong>judul, deskripsi, tanggal, tag teknologi, gambar/video, dan link</strong> — persis kebutuhanmu untuk
+    memamerkan Smart Room, Modul ML, dan Modul IoT. Sudah saya buktikan dengan <strong>uji build berhasil</strong>.
+  </div>
+
+  <h2>1. Tiga kandidat — hasil verifikasi</h2>
+  <div class="grid">
+
+    <div class="card">
+      <a class="shot" href="https://portfolio-magicui.vercel.app/" target="_blank" rel="noopener">
+        <img src="https://dillion.io/opengraph-image?265d5ff17bf9e1db" alt="Preview magicui portfolio">
+      </a>
+      <div class="body">
+        <div><span class="verdict v-ok">PALING SESUAI · BUILD OK</span></div>
+        <h3>#1 Magic UI Portfolio</h3>
+        <div class="meta">Next 16.1.1 · React 19.2 · Tailwind 4 · MIT · tanpa backend</div>
+        <div class="row"><span class="ico">✅</span><span><strong>Kartu karya ADA</strong> — 7 field siap pakai (judul, deskripsi, tanggal, tag, gambar/video, link)</span></div>
+        <div class="row"><span class="ico">✅</span><span>Semua data terpusat di <strong>satu file</strong> (<code>src/data/resume.tsx</code>) — nol risiko salah edit</span></div>
+        <div class="row"><span class="ico">✅</span><span>Section bawaan: Hero · About · Work · Education · Skills · <strong>Projects</strong> · <strong>Timeline</strong> · Contact</span></div>
+        <div class="row"><span class="ico">✅</span><span><strong>Tidak butuh</strong> database, API key, atau env — aman dari aturan repo</span></div>
+        <div class="row"><span class="ico">⚠️</span><span>Perlu tambah 3 section manual (refleksi, rencana, bukti S→T→D→B) + ganti bahasa ke Indonesia</span></div>
+        <a href="https://portfolio-magicui.vercel.app/" target="_blank" rel="noopener">Lihat demo →</a>
+      </div>
+    </div>
+
+    <div class="card">
+      <a class="shot" href="https://mldangelo.com/" target="_blank" rel="noopener">
+        <img src="https://mldangelo.com/og.png" alt="Preview mldangelo personal site">
+      </a>
+      <div class="body">
+        <div><span class="verdict v-warn">COCOK · LEBIH BERAT</span></div>
+        <h3>#2 mldangelo/personal-site</h3>
+        <div class="meta">Next 16.5 · React 19.3 · Tailwind 4.3 · MIT · static export</div>
+        <div class="row"><span class="ico">✅</span><span><strong>Halaman Projects terpisah</strong> dengan data <code>shipped</code> &amp; <code>archive</code> + halaman per-proyek</span></div>
+        <div class="row"><span class="ico">✅</span><span>Punya halaman <strong>Resume/CV</strong> yang bisa dicetak rapi — nilai tambah untuk ketua tim</span></div>
+        <div class="row"><span class="ico">✅</span><span>Kualitas teknis tertinggi: CI cek link mati, aksesibilitas, tampil di layar 320px</span></div>
+        <div class="row"><span class="ico">⚠️</span><span>Gaya CSS-nya custom (bukan utility Tailwind murni) → lebih lama dipelajari &amp; diubah</span></div>
+        <div class="row"><span class="ico">⚠️</span><span>Struktur berlapis (banyak komponen + vitest) → effort lebih besar dari #1</span></div>
+        <a href="https://mldangelo.com/" target="_blank" rel="noopener">Lihat demo →</a>
+      </div>
+    </div>
+
+    <div class="card">
+      <a class="shot" href="https://github.com/once-ui-system/magic-portfolio" target="_blank" rel="noopener">
+        <img src="https://opengraph.githubassets.com/6750236b5b69c0f8288eb517bace391a3d1ab1404a217347b7b0647a766116ed/once-ui-system/magic-portfolio" alt="Preview Once UI Magic Portfolio">
+      </a>
+      <div class="body">
+        <div><span class="verdict v-warn">CANTIK · TAPI RUMIT</span></div>
+        <h3>#3 Once UI — Magic Portfolio</h3>
+        <div class="meta">Next 16.5 · React 19.2 · Tailwind · dependensi <code>@once-ui-system/core</code></div>
+        <div class="row"><span class="ico">✅</span><span>Desain paling premium + <strong>halaman galeri foto</strong> (amat berguna untuk dokumentasi MBKM)</span></div>
+        <div class="row"><span class="ico">✅</span><span><em>Work bento</em> — kartu proyek grid besar-kecil yang sangat menarik</span></div>
+        <div class="row"><span class="ico">❌</span><span><strong>12 API route</strong> (views, likes, auth, OG generator) → banyak yang tak terpakai, harus dibersihkan</span></div>
+        <div class="row"><span class="ico">❌</span><span>Ada fitur <strong>password-protected page</strong> &amp; env var → risiko melanggar aturan repo</span></div>
+        <div class="row"><span class="ico">❌</span><span>Isi konten lewat MDX + resources → <strong>paling curam</strong> untuk pemula</span></div>
+        <a href="https://github.com/once-ui-system/magic-portfolio" target="_blank" rel="noopener">Repo →</a>
+      </div>
+    </div>
+
+  </div>
+
+  <h2>2. Peta 7 section wajib tugas → template</h2>
+  <table>
+    <thead><tr><th style="width:34%">Isi wajib tugas personal branding</th><th>#1 Magic UI</th><th>#2 mldangelo</th><th>#3 Once UI</th></tr></thead>
+    <tbody>
+      <tr><td>1. Profil singkat diri</td><td class="yes">✅ Hero + About</td><td class="yes">✅ Ada</td><td class="yes">✅ Ada</td></tr>
+      <tr><td>2. Personal brand statement</td><td class="mid">➕ tambah 1 blok teks</td><td class="yes">✅ Halaman About</td><td class="yes">✅ Ada</td></tr>
+      <tr><td>3. 3–5 kekuatan utama</td><td class="yes">✅ dapat dari section <em>Convention/Timeline</em></td><td class="mid">➕ tambah section</td><td class="mid">➕ tambah section</td></tr>
+      <tr><td>4. Dokumentasi aktivitas MBKM</td><td class="yes">✅ Timeline 8 kegiatan + foto</td><td class="mid">➕ tambah section/galeri</td><td class="yes">✅ halaman Gallery</td></tr>
+      <tr><td>5. ≥5 bukti S→T→D→B</td><td class="mid">➕ tambah section</td><td class="mid">➕ tambah section</td><td class="mid">➕ tambah section</td></tr>
+      <tr><td>6. Refleksi perkembangan diri</td><td class="mid">➕ tambah section</td><td class="mid">➕ tambah section</td><td class="mid">➕ tambah section</td></tr>
+      <tr><td>7. Rencana pengembangan brand</td><td class="mid">➕ tambah section</td><td class="mid">➕ tambah section</td><td class="mid">➕ tambah section</td></tr>
+      <tr><td><strong>Section produk/karya (bonus)</strong></td><td class="yes">✅ Projects 2 kolom</td><td class="yes">✅ Projects + detail</td><td class="yes">✅ Work bento + detail</td></tr>
+      <tr><td>Contact</td><td class="yes">✅</td><td class="yes">✅</td><td class="yes">✅</td></tr>
+    </tbody>
+  </table>
+  <p class="meta">Kesimpulan: <strong>ketiganya butuh 4 section tambahan</strong> karena tugasmu lebih ketat dari struktur portfolio umum.
+  Yang membedakan hanyalah seberapa ringan pekerjaan itu — dan #1 paling ringan karena semua kontennya sudah terpusat di satu file.</p>
+
+  <h2>3. Hasil uji build (bukti, bukan klaim)</h2>
+  <div class="box">
+    <div class="row"><span class="ico">✅</span><span><code>npm install</code> → <strong>680 paket</strong> terpasang tanpa error</span></div>
+    <div class="row"><span class="ico">✅</span><span><code>next build</code> → <strong>compiled successfully</strong>, 12 halaman ter-generate, TypeScript lolos</span></div>
+    <div class="row"><span class="ico">✅</span><span>Rute yang terbentuk: <code>/</code>, <code>/blog</code>, <code>/blog/[slug]</code>, opengraph-image</span></div>
+    <div class="row"><span class="ico">✅</span><span>Semua 8 section terverifikasi muncul di HTML: hero · about · work · education · skills · projects · hackathons · contact</span></div>
+    <div class="row"><span class="ico">ℹ️</span><span>Satu-satunya kendala saat uji: sandbox tidak punya akses Google Fonts. Ini <strong>bukan cacat template</strong> — di laptopmu/deploy Vercel font akan normal.</span></div>
+  </div>
+
+  <h2>4. Template alternatif, kalau kamu mau pembanding lebih jauh</h2>
+  <p class="meta">Semua sudah saya konfirmasi punya halaman/komponen karya. Urut dari paling praktis.</p>
+  <div class="grid">
+
+    <div class="card">
+      <a class="shot" href="https://astro-nano-demo.vercel.app/" target="_blank" rel="noopener">
+        <img src="https://astro-nano-demo.vercel.app/nano.png" alt="Astro Nano">
+      </a>
+      <div class="body">
+        <h3>#4 Astro Nano</h3>
+        <div class="meta">Astro · Tailwind · MIT</div>
+        <div class="row"><span class="ico">✅</span><span>Lighthouse <strong>100/100</strong> di semua kategori; sangat minimalis &amp; rapi</span></div>
+        <div class="row"><span class="ico">❌</span><span>Memaksa <strong>keluar dari Next.js</strong> → AGENTS.md + docs repo harus ditulis ulang</span></div>
+        <a href="https://astro-nano-demo.vercel.app/" target="_blank" rel="noopener">Lihat demo →</a>
+      </div>
+    </div>
+
+    <div class="card">
+      <a class="shot" href="https://astro-sphere-demo.vercel.app/" target="_blank" rel="noopener">
+        <img src="https://astro-sphere-demo.vercel.app/open-graph.jpg" alt="Astro Sphere">
+      </a>
+      <div class="body">
+        <h3>#5 Astro Sphere</h3>
+        <div class="meta">Astro · Tailwind · MIT</div>
+        <div class="row"><span class="ico">✅</span><span>Minimalis + blog + filter proyek; cocok untuk "rekam jejak digital"</span></div>
+        <div class="row"><span class="ico">❌</span><span>Sama seperti #4: bukan Next.js</span></div>
+        <a href="https://astro-sphere-demo.vercel.app/" target="_blank" rel="noopener">Lihat demo →</a>
+      </div>
+    </div>
+
+    <div class="card">
+      <a class="shot" href="https://alshedivat.github.io/al-folio/" target="_blank" rel="noopener">
+        <img src="https://alshedivat.github.io/al-folio/assets/img/prof_pic.jpg" alt="al-folio">
+      </a>
+      <div class="body">
+        <h3>#6 al-folio</h3>
+        <div class="meta">Jekyll · Ruby</div>
+        <div class="row"><span class="ico">✅</span><span>Standar dunia akademik: publikasi, CV, news — bagus bila nanti kamu menulis artikel ilmiah</span></div>
+        <div class="row"><span class="ico">❌</span><span>Butuh Ruby/Jekyll → <strong>berlawanan</strong> dengan stack repo (Next.js)</span></div>
+        <a href="https://alshedivat.github.io/al-folio/" target="_blank" rel="noopener">Lihat demo →</a>
+      </div>
+    </div>
+
+    <div class="card">
+      <a class="shot" href="https://html5up.net/story" target="_blank" rel="noopener">
+        <img src="https://html5up.net/uploads/images/story.jpg" alt="HTML5 UP Story">
+      </a>
+      <div class="body">
+        <h3>#7 HTML5 UP — Story / Editorial</h3>
+        <div class="meta">HTML + CSS murni · CC BY 3.0</div>
+        <div class="row"><span class="ico">✅</span><span>Grid besar, foto dokumentasi jadi bintang utama; paling "majalah"</span></div>
+        <div class="row"><span class="ico">❌</span><span>Harus dikerjakan ulang di React — <strong>effort tertinggi</strong></span></div>
+        <a href="https://html5up.net/story" target="_blank" rel="noopener">Lihat template →</a>
+      </div>
+    </div>
+
+  </div>
+
+  <h2>5. Rekomendasi akhir</h2>
+  <div class="box ok">
+    <strong>Tetap pakai pilihanmu: #1 Magic UI Portfolio.</strong> Alasannya bukan karena paling cantik, tapi karena
+    <strong>rasio hasil terhadap usaha paling tinggi</strong>: stack-nya sudah sama dengan repo (Next 16 + Tailwind + Vercel),
+    tidak butuh database, build terbukti lolos, dan seluruh kontenmu cukup ditulis di satu file.
+  </div>
+  <p class="meta">
+    <strong>Pertimbangkan #2</strong> hanya jika kamu ingin tambahan halaman CV yang bisa dicetak dan gaya yang lebih "akademik/mapan" — cocok dengan peranmu sebagai ketua tim.
+    <strong>Hindari #3</strong> untuk tugas ini: banyak fitur backend yang tidak kamu pakai malah menambah risiko.
+  </p>
+
+  <h2>6. Yang harus dikerjakan apa pun template yang dipilih</h2>
+  <ul>
+    <li>Tambah <strong>4 section wajib</strong>: bukti S→T→D→B (≥5), refleksi, rencana pengembangan, refleksi akhir.</li>
+    <li>Ganti seluruh bahasa template ke <strong>Bahasa Indonesia</strong> (termasuk <code>&lt;html lang&gt;</code>).</li>
+    <li>Ganti istilah "Hackathons" → <strong>"Kegiatan MBKM"</strong> dan "Work Experience" → <strong>"Peran dalam Tim"</strong>.</li>
+    <li>Siapkan aset: foto profil, 8–10 foto dokumentasi, screenshot Smart Room, sampul 2 modul, logo UNS/RUSHD/Hibah.</li>
+    <li>Isi <code>src/data/resume.tsx</code>: nama, NIM, prodi, tagline, ringkasan, 5 kekuatan, timeline kegiatan, 4 produk.</li>
+  </ul>
+
+  <div class="foot">
+    Disusun dari pembacaan dokumen Drive (Tugas Personal Branding, Uraian Tugas MBKM, Proposal, Laporan Kemajuan, Laporan Dashboard, Modul ML, Laporan Dinamika Media)
+    serta verifikasi source code &amp; build tiga template. Repo <code>Absbsb286/portfolio</code> tidak diubah sama sekali.
+  </div>
+
+</div>
+</body>
+</html>

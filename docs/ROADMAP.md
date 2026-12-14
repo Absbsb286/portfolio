@@ -34,3 +34,8 @@ Selesai. Repo bersih, riwayat Git baru, repo GitHub bernama `portfolio`.
 
 - Push ke `main`
 - Verifikasi hasil di Vercel
+
+## Catatan progres
+
+- Fase 1 & 2 selesai 2026-12-14: template Magic UI Portfolio terpasang.
+- Fase 3 selesai 2026-12-14: konten disusun; menunggu aset foto.

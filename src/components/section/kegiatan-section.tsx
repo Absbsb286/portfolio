@@ -40,7 +40,7 @@ export default function KegiatanSection() {
                   <img
                     src={item.gambar}
                     alt={`Dokumentasi: ${item.judul}`}
-                    className="w-full h-40 object-cover bg-muted"
+                    className="w-full aspect-[16/10] object-cover bg-muted"
                     loading="lazy"
                   />
                   <span className="absolute top-2 left-2 font-mono text-[11px] bg-black/70 text-white px-2 py-0.5 rounded">

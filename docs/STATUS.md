@@ -1,10 +1,5 @@
-# STATUS
+# Status Pekerjaan
 
-Catatan progres project portfolio.
-
-## Ringkasan
-
-- Fase saat ini: **reset repo selesai, menunggu pemilihan template**
 - Terakhir diperbarui: 2026-12-14
 
 ## Sudah selesai
@@ -12,24 +7,30 @@ Catatan progres project portfolio.
 - [x] Repo dikosongkan dari project TaskFlow
 - [x] Scaffold Next.js 16, TypeScript, Tailwind dipertahankan
 - [x] README, AGENTS.md, dan docs ditulis ulang untuk portfolio
-- [x] Riwayat Git direset menjadi satu commit awal
 - [x] Repo GitHub diganti nama menjadi `portfolio`
-- [x] **Riset template** — shortlist dan alasan pemilihan dicatat di `docs/TEMPLATES.md`
+- [x] Riset template, lalu pilih **Magic UI Portfolio (dillionverma/portfolio, MIT)**
+- [x] Konten 7 ketentuan tugas + refleksi akhir + produk
+- [x] Hapus seluruh kalimat penafian dan terapkan skill humanizer (26 kaidah)
+- [x] Audit menyeluruh 26 kaidah, hasil bersih
+- [x] Domain publik Vercel aktif: https://portfolio-abdulfattah.vercel.app
+- [x] 21 gambar asli dari Drive `Folder Branding` terpasang dan terverifikasi
+- [x] Kontainer gambar disamakan rasionya dengan gambar aslinya
+- [x] **Kustomisasi mudah**: teks di `content/**/*.txt`, gambar di `public/gambar/` berkode
+- [x] Panduan lengkap di `docs/CARA-MENGUBAH-KONTEN.md`
 
 ## Sedang dikerjakan
 
-- Memilih template portfolio dari GitHub (shortlist di `docs/TEMPLATES.md`)
+- Tidak ada. Menunggu masukan dosen atau revisi konten.
 
 ## Berikutnya
 
-- Sesuaikan template dengan identitas dan isi portfolio
-- Isi konten: profil, karya, kontak
-- Verifikasi build, tampilan desktop/mobile, dan aksesibilitas
-- Deploy
+- Perbarui isi `.txt` di `content/` bila ada data yang berubah
+- Ganti gambar di `public/gambar/` dengan kode yang sama bila ada foto baru
+- Perbarui portfolio tiap semester (target di bagian Rencana)
 
 ## Blocker
 
-- Belum ada.
+- Tidak ada.
 
 ## Keputusan penting
 
@@ -37,6 +38,22 @@ Catatan progres project portfolio.
 |---|---|---|
 | 2026-12-14 | Reset total repo dan riwayat Git | Memulai website portfolio dari nol |
 | 2026-12-14 | Stack tetap Next.js 16 + TypeScript + Tailwind | Scaffold sudah terpasang dan cocok untuk Vercel |
+| 2026-12-14 | Template Magic UI Portfolio | Stack identik, tanpa backend, lisensi MIT |
+| 2026-12-14 | Domain `portfolio-abdulfattah.vercel.app` | Proteksi deployment Vercel tidak dapat dimatikan dari konektor |
+| 2026-12-14 | Seluruh teks dibaca dari `content/**/*.txt` | Pemilik situs bisa mengubah isi tanpa menyentuh kode |
+| 2026-12-14 | Seluruh gambar berkode di `public/gambar/` | Menimpa berkas bernama sama langsung memperbarui situs |
+| 2026-12-14 | Halaman tetap statis (`○ Static`) | Berkas `.txt` dibaca saat build, situs cepat dan hemat |
+
+## Cara kerja kustomisasi
+
+- `src/data/konten.ts` membaca berkas `.txt` (format `kunci = nilai`, `[bagian]`, `- daftar`).
+- `src/data/gambar.ts` memetakan kode gambar (`P01`, `S01`, `G03`, ...) ke berkas di `public/gambar/`.
+- `src/data/index.ts` menyusun `DATA`, `TEKS`, `SITUS` dari keduanya.
+- Saat `npm run dev`, waktu ubah berkas konten diperiksa setiap permintaan sehingga
+  menyimpan `.txt` lalu menyegarkan halaman langsung memperbarui tampilan.
+- Saat `npm run build` (produksi), berkas dibaca sekali dan halaman dirasterisasi statis.
+- Komponen `"use client"` tidak boleh mengimpor `@/data` karena modul itu memakai `node:fs`;
+  data dikirim lewat props dari server component (contoh: `work-section.tsx`).
 
 ## Catatan rujukan template
 

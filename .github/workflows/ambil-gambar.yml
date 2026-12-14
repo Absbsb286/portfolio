@@ -1,0 +1,91 @@
+name: Ambil Gambar dari Drive
+
+# Sekali pakai: mengunduh gambar dari folder Drive "Folder Branding",
+# memotongnya sesuai spesifikasi website, lalu menyimpannya ke public/.
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - '.github/workflows/ambil-gambar.yml'
+
+permissions:
+  contents: write
+
+jobs:
+  ambil:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+
+      - name: Pasang Pillow
+        run: pip install --quiet pillow
+
+      - name: Unduh dari Google Drive
+        run: |
+          mkdir -p public/_sumber
+          gagal=0
+          ambil() {
+            id="$1"; nama="$2"
+            tujuan="public/_sumber/$nama"
+            for percobaan in 1 2; do
+              curl -sL --retry 2 --max-time 90 \
+                "https://drive.usercontent.google.com/download?id=${id}&export=download&confirm=t" \
+                -o "$tujuan" || true
+              ukuran=$(stat -c%s "$tujuan" 2>/dev/null || echo 0)
+              jenis=$(file -b "$tujuan" 2>/dev/null || echo kosong)
+              if [ "$ukuran" -gt 5000 ] && ! echo "$jenis" | grep -qi "html\|text"; then
+                echo "  OK    $nama  ($ukuran byte, $jenis)"
+                return 0
+              fi
+              sleep 2
+            done
+            echo "  GAGAL $nama  ($ukuran byte, $jenis)"
+            rm -f "$tujuan"
+            gagal=$((gagal+1))
+            return 0
+          }
+
+          ambil 1wfZpjJFIomoqyxn-843T4LZ131AcPT7p  profil.jpg
+          ambil 1JRbenIR_lR0uIzbZZp9LuZR1AMtu5xM1  analisis-media.jpg
+          ambil 1nWbYAQKaEdF5P92O__HcgVBqKSz8ry9r  modul-iot.jpg
+          ambil 1zLDima9WLapwt_-IOX5_bJVB8DAx5M2o  modul-ml.jpg
+          ambil 1wqP0RXZUzNXKB5hTu-f6XEv78yWkKDj3  smart-room.jpg
+          ambil 1tnmjlVyWFgPBMHpZwmATmffgU7cg8IUn  kekuatan-1.jpg
+          ambil 1TS7nsMwjCfm6ERjMgFOi3RAFHIAy2h3i  kekuatan-2.jpg
+          ambil 1grSZXjuIT3gu_RT6b5iEyNJePEpmBVKb  kekuatan-3.jpg
+          ambil 1isFjloZxSI3xZiClOi4OFErMyFW4UBbm  kekuatan-4.jpg
+          ambil 1Dr4zPfnjpkGOs0SJVj41z5AmWa2BCbDk  kekuatan-5.jpg
+          ambil 1rMNNtz3WFPKgXsyVQB3ge3XmKMJ6YmcL  kegiatan-1.jpg
+          ambil 1JJYhudxLuNXNL9UMdquA6ei2__fbP1xN  kegiatan-2.jpg
+          ambil 1mgMmWyFKnP8H6IVp_2H6AgyPkyIjTX-u  kegiatan-3.jpg
+          ambil 1PGnIQX72z-efaFSayDsMm7F0V5AlI49c  kegiatan-4.jpg
+          ambil 1yamKINNsaj6WQZeSTJwL3zrxrwmsmJr1  kegiatan-5.jpg
+          ambil 1OyA0tW8EgfDazCKC3PWITvLKtKzuj2-w  kegiatan-6.jpg
+          ambil 1bxWHkIXpLyaAD-xWF0t2fiTsqBCC80LO  kegiatan-7.jpg
+          ambil 1ssS4LOtHnpS0uv87sZrxMVtuc0jKtVVp  kegiatan-8.jpg
+          ambil 1U9NYsXyVTIZzOoNVkKi7ASqt8ADrMyh3  jarpak.png
+          ambil 1oxovgGqFjsX5BTG-jLStfK76cyR33qDj  rushd.png
+          ambil 1zuvNplIk7G3_gtxdp08WCRB4WC-GZpxL  uns.png
+
+          echo "-----------------------------"
+          echo "gagal: $gagal dari 21"
+          ls -la public/_sumber
+
+      - name: Potong dan pasang
+        run: python3 scripts/pasang-gambar.py
+
+      - name: Simpan
+        run: |
+          git config user.name "Absbsb286"
+          git config user.email "132737118+Absbsb286@users.noreply.github.com"
+          git add public
+          if git diff --cached --quiet; then
+            echo "Tidak ada perubahan untuk disimpan."
+          else
+            git commit -m "feat: pasang 21 gambar dari Folder Branding Drive"
+            git push
+          fi

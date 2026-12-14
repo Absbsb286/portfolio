@@ -7,12 +7,12 @@ const DELAY = 0.04;
 /** Placeholder gambar: menampilkan keterangan yang jelas bila foto belum ada. */
 function GambarPlaceholder({ src, alt }: { src: string; alt: string }) {
   return (
-    <div className="relative w-full h-44 overflow-hidden bg-muted border-b border-border">
+    <div className="relative w-full h-full min-h-44 overflow-hidden bg-muted border-b md:border-b-0 md:border-r border-border">
       {/* eslint-disable-next-line @next/next/no-img-element */}
       <img
         src={src}
         alt={alt}
-        className="w-full h-44 object-cover"
+        className="absolute inset-0 w-full h-full object-cover"
         loading="lazy"
       />
     </div>

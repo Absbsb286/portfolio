@@ -77,3 +77,38 @@ npm run dev     # lihat di http://localhost:3000
 
 Jika sebuah gambar belum ada, halaman tetap tampil (area gambar berwarna abu-abu),
 jadi kamu bisa mengganti bertahap tanpa membuat website rusak.
+
+## 9. Sumber gambar yang tersedia di Drive
+
+Folder Drive `1vyGsl5IEQ8RtazX7W-VI0L0WTPzCBAyi` berisi **PDF dan satu subfolder Diagram**.
+Tidak ada berkas foto (JPG/PNG) langsung di dalamnya, tetapi isi PDF bisa dijadikan sumber gambar.
+
+| Berkas di Drive | Dipakai untuk gambar |
+|---|---|
+| `Laporan Dashboard.pdf` | `karya/smart-room.jpg`, `kekuatan/kekuatan-1.jpg` |
+| `Modul-Machine-Learning-SMA.pdf` | `karya/modul-ml.jpg`, `kekuatan/kekuatan-2.jpg`, `kegiatan/kegiatan-7.jpg` |
+| `Rancangan Modul IoT.pdf` | `karya/modul-iot.jpg`, `kekuatan/kekuatan-4.jpg`, `kegiatan/kegiatan-1.jpg` |
+| `LAPORAN AKHIR Dinamika Media Pembelajaran.pdf` | `karya/analisis-media.jpg` |
+| `Laporan Kemajuan.pdf` | `kekuatan/kekuatan-3.jpg`, `kekuatan/kekuatan-5.jpg`, `kegiatan/kegiatan-2..6.jpg` |
+| `Diagram/` | alur wizard dan diagram sistem |
+| `PROPOSAL MBKM TIM FATTAH.pdf` | cadangan untuk foto kegiatan |
+| `Tugas Personal Branding.pdf` | acuan ketentuan tugas, bukan sumber gambar |
+
+Yang **tidak bisa** diambil dari PDF mana pun:
+
+- `profil.jpg` (foto wajah) — wajib foto asli
+- `logo/uns.png`, `logo/rushd.png`, `logo/jarpak.png` — ambil dari situs resmi masing-masing lembaga
+- `kegiatan/kegiatan-8.jpg` (foto forum sosialisasi) — butuh dokumentasi asli
+
+Cara mengambil gambar dari PDF saat berkasnya sudah tersedia:
+
+```bash
+pip install --break-system-packages pymupdf pillow
+python3 - <<'PY'
+import pymupdf
+doc = pymupdf.open("Laporan Dashboard.pdf")
+for i, page in enumerate(doc):
+    pix = page.get_pixmap(dpi=150)
+    pix.save(f"dashboard-hal{i+1}.png")
+PY
+```

@@ -49,7 +49,7 @@ export default function KekuatanSection() {
             <BlurFade key={item.nomor} delay={DELAY * 3 + i * 0.05}>
               <article className="border border-border rounded-xl overflow-hidden bg-card hover:ring-2 hover:ring-muted transition-all duration-200">
                 <div className="grid md:grid-cols-[minmax(0,18rem)_1fr]">
-                  <GambarPlaceholder src={item.gambar} alt={`Bukti: ${item.judul}`} />
+                  <GambarPlaceholder src={item.gambar} alt={`Dokumentasi ${item.judul}`} />
                   <div className="p-6 flex flex-col gap-3">
                     <div className="flex items-start justify-between gap-3">
                       <div className="flex items-baseline gap-3">

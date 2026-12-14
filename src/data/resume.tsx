@@ -31,11 +31,11 @@ export const DATA = {
   tagline: "Membangun Infrastruktur Digital untuk Pembelajaran",
 
   description:
-    "Calon guru fisika yang percaya bahwa literasi teknologi tidak cukup diajarkan lewat ceramah — jadi saya membangun sistemnya.",
+    "Calon guru fisika yang percaya bahwa literasi teknologi tidak cukup diajarkan lewat ceramah. Karena itu saya membangun sistemnya.",
 
   // Ringkasan singkat (mendukung Markdown).
   summary:
-    "Saya mahasiswa Pendidikan Fisika FKIP Universitas Sebelas Maret dan **Ketua Pelaksana** tim Hibah Pembelajaran Berdampak (Jarpak) ID 2652 di SMA Unggulan RUSHD Sragen. Selama lima bulan, tim kami menyusun modul mikrokontroler–sensor–IoT, membangun situs **Smart Room**, dan mengembangkan modul *machine learning* untuk siswa SMA. Fokus saya sederhana: menerjemahkan teknologi yang rumit menjadi pengalaman belajar yang bisa dipakai siswa.",
+    "Saya mahasiswa Pendidikan Fisika FKIP Universitas Sebelas Maret dan **Ketua Pelaksana** tim Hibah Pembelajaran Berdampak (Jarpak) ID 2652 di SMA Unggulan RUSHD Sragen. Selama lima bulan, tim kami menyusun modul mikrokontroler, sensor, dan IoT, membangun situs **Smart Room**, dan mengembangkan modul *machine learning* untuk siswa SMA. Saya memusatkan diri pada satu hal, yaitu menerjemahkan teknologi yang rumit menjadi pengalaman belajar yang bisa dipakai siswa.",
 
   hero: {
     // Kalimat pembuka pada bagian hero.
@@ -54,11 +54,11 @@ export const DATA = {
   brand: {
     judul: "Personal Brand Statement",
     statement:
-      "Saya ingin dikenal sebagai calon guru fisika yang membangun infrastruktur pembelajaran digital: merancang sistem, menyusun modul, dan memimpin tim agar teknologi benar-benar sampai ke tangan siswa.",
+      "Saya ingin dikenal sebagai calon guru fisika yang membangun infrastruktur pembelajaran digital, mulai dari merancang sistem, menyusun modul, sampai memimpin tim agar teknologi benar-benar sampai ke tangan siswa.",
     paragraf:
-      "Sensor yang membaca suhu ruang kelas tidak berguna kalau siswa tidak tahu cara memaknainya. Modul yang rapi tidak berguna kalau tidak pernah dipakai. Karena itu saya menutup setiap pekerjaan dengan pertanyaan yang sama: apakah ini membuat siswa lebih mampu berpikir dan memecahkan masalah?",
+      "Sensor yang membaca suhu ruang kelas tidak berguna kalau siswa tidak tahu cara memaknainya. Modul yang rapi tidak berguna kalau tidak pernah dipakai. Karena itu setiap pekerjaan saya tutup dengan pertanyaan yang sama. Apakah ini membuat siswa lebih mampu berpikir dan memecahkan masalah?",
     pembeda:
-      "Yang membedakan saya: saya membangun, menguji, lalu mempertanggungjawabkannya bersama tim.",
+      "Yang membedakan saya adalah cara kerja ini. Saya membangun, menguji, lalu mempertanggungjawabkannya bersama tim.",
     nilai: [
       {
         judul: "Bagi siswa",
@@ -135,7 +135,7 @@ export const DATA = {
       start: "Agustus 2026",
       end: "Desember 2026",
       description:
-        "Memimpin tim 5 mahasiswa dengan 8 program kerja selama 5 bulan. Menyusun pembagian penanggung jawab, jadwal pelaksanaan, dan pelacakan capaian luaran. Mengoordinasikan komunikasi dengan sekolah mitra dan dosen pembimbing. Hasil: seluruh program terlaksana dan luaran utama (modul mikrokontroler–sensor–IoT serta situs Smart Room) tercapai penuh.",
+        "Memimpin tim 5 mahasiswa dengan 8 program kerja selama 5 bulan. Menyusun pembagian penanggung jawab, jadwal pelaksanaan, dan pelacakan capaian luaran. Mengoordinasikan komunikasi dengan sekolah mitra dan dosen pembimbing. Seluruh program terlaksana dan luaran utamanya, modul mikrokontroler, sensor, dan IoT serta situs Smart Room, tercapai penuh.",
     },
     {
       company: "Penanggung Jawab Situs Web Smart Room",
@@ -159,7 +159,7 @@ export const DATA = {
       start: "Oktober 2026",
       end: "November 2026",
       description:
-        "Menyusun modul 7 bab dengan alokasi 32 jam pelajaran untuk kelas XI–XII. Materi dimulai dari data sensor, pengolahan dengan Python dan Google Colab, regresi linear, klasifikasi, hingga penerapan model ke aplikasi web. Setiap bab dilengkapi tujuan pembelajaran, analogi sehari-hari, contoh perhitungan, praktikum, cek pemahaman, dan rangkuman.",
+        "Menyusun modul 7 bab dengan alokasi 32 jam pelajaran untuk kelas XI dan XII. Materi dimulai dari data sensor, pengolahan dengan Python dan Google Colab, regresi linear, klasifikasi, hingga penerapan model ke aplikasi web. Setiap bab dilengkapi tujuan pembelajaran, analogi sehari-hari, contoh perhitungan, praktikum, cek pemahaman, dan rangkuman.",
     },
   ],
 
@@ -206,7 +206,7 @@ export const DATA = {
       judul: "Technology System Builder",
       ringkas: "Membangun sistem digital yang utuh, bukan sekadar memakai alat.",
       isi: "Membangun situs Smart Room dari antarmuka sampai basis data. Situs ini memantau lima parameter ruangan secara waktu nyata, mengendalikan perangkat dari jarak jauh, memberi rekomendasi pengawatan, dan membuat kode secara otomatis. Sistem sudah diluncurkan dan dipakai sebagai acuan proyek siswa.",
-      bukti: "Bukti: Situs Smart Room terverifikasi fungsional, keamanan, dan kinerjanya.",
+      bukti: "Terbukti dari situs Smart Room yang terverifikasi fungsional, aman, dan berkinerja baik.",
       gambar: "/kekuatan/kekuatan-1.jpg",
       tag: "Pengembangan sistem",
     },
@@ -214,8 +214,8 @@ export const DATA = {
       nomor: "02",
       judul: "Instructional Designer",
       ringkas: "Menyusun bahan ajar yang bisa dipakai tanpa prasyarat teknis.",
-      isi: "Menyusun modul machine learning 7 bab / 32 jam pelajaran dengan analogi sehari-hari, kode pendek berkomentar, dan dua jalur praktikum (perangkat nyata atau data contoh). Turut menyusun modul mikrokontroler–sensor–IoT yang telah divalidasi sebelum digunakan.",
-      bukti: "Bukti: Modul 'From Sensors to Web Apps' siap dipakai lintas mata pelajaran.",
+      isi: "Menyusun modul machine learning 7 bab / 32 jam pelajaran dengan analogi sehari-hari, kode pendek berkomentar, dan dua jalur praktikum (perangkat nyata atau data contoh). Turut menyusun modul mikrokontroler, sensor, dan IoT yang telah divalidasi sebelum digunakan.",
+      bukti: "Terbukti dari modul From Sensors to Web Apps yang siap dipakai lintas mata pelajaran.",
       gambar: "/kekuatan/kekuatan-2.jpg",
       tag: "Desain pembelajaran",
     },
@@ -224,7 +224,7 @@ export const DATA = {
       judul: "Project Leader",
       ringkas: "Menjaga delapan program kerja tetap selaras dan selesai.",
       isi: "Memimpin tim lima mahasiswa selama lima bulan. Saya menetapkan penanggung jawab tiap kegiatan, menyusun jadwal, memantau capaian luaran, dan menjaga komunikasi dengan sekolah mitra serta dosen pembimbing.",
-      bukti: "Bukti: Seluruh program terlaksana; luaran utama tercapai penuh.",
+      bukti: "Terbukti dari seluruh program yang terlaksana dan luaran utama yang tercapai penuh.",
       gambar: "/kekuatan/kekuatan-3.jpg",
       tag: "Kepemimpinan",
     },
@@ -233,7 +233,7 @@ export const DATA = {
       judul: "Complexity Simplifier",
       ringkas: "Merancang antarmuka agar teknologi rumit tetap bisa dipakai siswa.",
       isi: "Menerjemahkan konfigurasi sensor dan perangkat menjadi alur empat langkah terpandu, termasuk pengaturan ambang batas dan uji coba. Hasilnya, siswa SMA bisa merancang sistem pemantauannya sendiri tanpa menulis kode dari nol.",
-      bukti: "Bukti: Alur wizard, ambang batas, dan uji coba terdokumentasi.",
+      bukti: "Terbukti dari alur wizard, ambang batas, dan uji coba yang terdokumentasi.",
       gambar: "/kekuatan/kekuatan-4.jpg",
       tag: "UX untuk pendidikan",
     },
@@ -241,8 +241,8 @@ export const DATA = {
       nomor: "05",
       judul: "Evidence-driven Problem Solver",
       ringkas: "Membuktikan kualitas dengan pengujian, bukan dengan klaim.",
-      isi: "Menjalankan pengujian fungsional, pengujian keamanan, serta pengujian kinerja dan keandalan, lalu mendokumentasikan hasilnya. Ketika kendala muncul — sensor rusak, jaringan tidak stabil, siswa kesulitan perangkat lunak referensi — solusi dicari dan dicatat, bukan dihindari.",
-      bukti: "Bukti: Bab hasil pengujian pada laporan produk Smart Room.",
+      isi: "Menjalankan pengujian fungsional, pengujian keamanan, serta pengujian kinerja dan keandalan, lalu mendokumentasikan hasilnya. Ketika kendala muncul, misalnya sensor rusak, jaringan tidak stabil, atau siswa kesulitan perangkat lunak referensi, solusi dicari dan dicatat, bukan dihindari.",
+      bukti: "Terbukti dari bab hasil pengujian pada laporan produk Smart Room.",
       gambar: "/kekuatan/kekuatan-5.jpg",
       tag: "Berbasis bukti",
     },
@@ -266,7 +266,7 @@ export const DATA = {
       situasi:
         "Machine learning dianggap materi yang menuntut matematika lanjut, sehingga sulit dipahami siswa sekolah menengah.",
       tindakan:
-        "Menyusun modul 7 bab dengan alur utuh: data sensor, pengolahan Python, model sederhana, pengujian model, hingga dibungkus menjadi aplikasi web.",
+        "Menyusun modul 7 bab dengan alur utuh, mulai dari data sensor, pengolahan Python, model sederhana, pengujian model, hingga dibungkus menjadi aplikasi web.",
       dampak:
         "Modul siap digunakan sebagai bahan belajar mandiri maupun terbimbing, dengan praktikum yang tetap bisa dijalankan meski laboratorium terbatas.",
     },
@@ -307,7 +307,7 @@ export const DATA = {
     {
       title: "Situs Web Smart Room",
       href: "#kegiatan",
-      dates: "Sep – Okt 2026",
+      dates: "Sep sampai Okt 2026",
       description:
         "Pemantauan suhu, kelembapan, gas, kebisingan, dan gerakan secara waktu nyata, dilengkapi kendali perangkat ruangan, rekomendasi pengawatan, dan pembuatan kode otomatis.",
       technologies: ["Next.js", "TypeScript", "Tailwind", "Supabase", "MQTT", "Socket.IO"],
@@ -318,20 +318,20 @@ export const DATA = {
     {
       title: "Modul Machine Learning",
       href: "#kegiatan",
-      dates: "Okt – Nov 2026",
+      dates: "Okt sampai Nov 2026",
       description:
-        "“From Sensors to Web Apps” — 7 bab, 32 jam pelajaran untuk Fase F kelas XI–XII. Dari data sensor, Python dan Google Colab, regresi, klasifikasi, hingga aplikasi web.",
+        "“From Sensors to Web Apps”, 7 bab, 32 jam pelajaran untuk Fase F kelas XI dan XII. Dari data sensor, Python dan Google Colab, regresi, klasifikasi, hingga aplikasi web.",
       technologies: ["Python", "Google Colab", "scikit-learn", "ESP32"],
       links: [],
       video: undefined as string | undefined,
       image: "/karya/modul-ml.jpg",
     },
     {
-      title: "Modul Mikrokontroler–Sensor–IoT",
+      title: "Modul Mikrokontroler, Sensor, dan IoT",
       href: "#kegiatan",
       dates: "Agu 2026",
       description:
-        "Panduan praktik lima sensor: intensitas cahaya BH1750, suhu–kelembapan DHT11/DHT22, kebisingan KY-037 dan GY-MAX4466, serta polutan MQ-135. Telah divalidasi sebelum dipakai.",
+        "Panduan praktik lima sensor, yaitu intensitas cahaya BH1750, suhu dan kelembapan DHT11/DHT22, kebisingan KY-037 dan GY-MAX4466, serta polutan MQ-135. Telah divalidasi sebelum dipakai.",
       technologies: ["Arduino", "Sensor", "IoT", "Modul Ajar"],
       links: [],
       video: undefined as string | undefined,
@@ -342,7 +342,7 @@ export const DATA = {
       href: "#kegiatan",
       dates: "Des 2026",
       description:
-        "Kajian literatur media pembelajaran fisika 2016–2026, dilengkapi observasi kelas, wawancara guru, survei siswa, dan rekomendasi perbaikan pemanfaatan media.",
+        "Kajian literatur media pembelajaran fisika dari 2016 sampai 2026, dilengkapi observasi kelas, wawancara guru, survei siswa, dan rekomendasi perbaikan pemanfaatan media.",
       technologies: ["Kajian Literatur", "Observasi", "Evaluasi"],
       links: [],
       video: undefined as string | undefined,
@@ -354,8 +354,8 @@ export const DATA = {
   kegiatan: [
     {
       nomor: "01",
-      judul: "Penyusunan Modul Mikrokontroler–Sensor–IoT",
-      tanggal: "10 – 28 Agustus 2026",
+      judul: "Penyusunan Modul Mikrokontroler, Sensor, dan IoT",
+      tanggal: "10 sampai 28 Agustus 2026",
       pj: "Muhammad Afif Al Ayyubi",
       saya: false,
       deskripsi:
@@ -364,28 +364,28 @@ export const DATA = {
     },
     {
       nomor: "02",
-      judul: "Pembinaan Rutin Integrasi Mikrokontroler–Sensor–IoT",
-      tanggal: "25 September – 20 November 2026",
+      judul: "Pembinaan Rutin Integrasi Mikrokontroler, Sensor, dan IoT",
+      tanggal: "25 September sampai 20 November 2026",
       pj: "Naufal Rafi Radhiansyah",
       saya: false,
       deskripsi:
-        "Pendampingan rutin tiga hari dalam sepekan: prinsip kerja mikrokontroler, pemrograman, dan integrasi sensor.",
+        "Pendampingan rutin tiga hari dalam sepekan, mencakup prinsip kerja mikrokontroler, pemrograman, dan integrasi sensor.",
       gambar: "/kegiatan/kegiatan-2.jpg",
     },
     {
       nomor: "03",
       judul: "Penyusunan Situs Web Smart Room",
-      tanggal: "25 September – 26 Oktober 2026",
+      tanggal: "25 September sampai 26 Oktober 2026",
       pj: "Abdul Fattah Nagata Jaya Negara",
       saya: true,
       deskripsi:
-        "Membangun program percontohan IoT: pemantauan ruangan, kendali perangkat, dan kode otomatis.",
+        "Membangun program percontohan IoT untuk pemantauan ruangan, kendali perangkat, dan kode otomatis.",
       gambar: "/kegiatan/kegiatan-3.jpg",
     },
     {
       nomor: "04",
       judul: "Pembinaan Rutin Penulisan Ilmiah",
-      tanggal: "2 Oktober – 20 November 2026",
+      tanggal: "2 Oktober sampai 20 November 2026",
       pj: "Wardah Aulia",
       saya: false,
       deskripsi:
@@ -395,7 +395,7 @@ export const DATA = {
     {
       nomor: "05",
       judul: "Pelatihan Proyek Berbasis IoT",
-      tanggal: "13 – 30 Oktober 2026",
+      tanggal: "13 sampai 30 Oktober 2026",
       pj: "Sahlani Alifia Majid",
       saya: false,
       deskripsi:
@@ -405,7 +405,7 @@ export const DATA = {
     {
       nomor: "06",
       judul: "Penyusunan Machine Learning",
-      tanggal: "30 Oktober – 20 November 2026",
+      tanggal: "30 Oktober sampai 20 November 2026",
       pj: "Naufal Rafi Radhiansyah",
       saya: false,
       deskripsi:
@@ -415,7 +415,7 @@ export const DATA = {
     {
       nomor: "07",
       judul: "Penyusunan Modul Machine Learning",
-      tanggal: "30 Oktober – 20 November 2026",
+      tanggal: "30 Oktober sampai 20 November 2026",
       pj: "Abdul Fattah Nagata Jaya Negara",
       saya: true,
       deskripsi:
@@ -459,7 +459,7 @@ export const DATA = {
     {
       nomor: "05",
       judul: "Yang harus terus saya tingkatkan",
-      isi: "Tiga hal yang sedang saya latih: menyampaikan gagasan teknis secara lisan di depan forum, mengambil keputusan lebih cepat saat tim menemui jalan buntu, dan menulis dokumentasi yang tetap terbaca oleh orang yang tidak terlibat langsung.",
+      isi: "Ada tiga hal yang sedang saya latih, yaitu menyampaikan gagasan teknis secara lisan di depan forum, mengambil keputusan lebih cepat saat tim menemui jalan buntu, dan menulis dokumentasi yang tetap terbaca oleh orang yang tidak terlibat langsung.",
     },
   ],
 
@@ -469,25 +469,25 @@ export const DATA = {
       nomor: "01",
       judul: "Memperdalam rekayasa sistem",
       isi: "Melanjutkan proyek IoT dan web berbasis data, termasuk penanganan data waktu nyata dan keamanan aplikasi.",
-      target: "Target: satu proyek sistem teruji per semester.",
+      target: "Sasarannya satu proyek sistem teruji setiap semester.",
     },
     {
       nomor: "02",
       judul: "Mengembangkan penelitian pendidikan",
       isi: "Menyusun instrumen evaluasi dan mengukur dampak media pembelajaran terhadap pemahaman siswa, tidak berhenti pada penilaian kelayakan produk.",
-      target: "Target: satu artikel ilmiah dipublikasikan.",
+      target: "Sasarannya satu artikel ilmiah terpublikasi.",
     },
     {
       nomor: "03",
       judul: "Melatih komunikasi ilmiah",
       isi: "Mempresentasikan hasil karya di forum dosen, guru, dan siswa, serta menuliskan proses teknis dengan bahasa yang dipahami audiens non-teknis.",
-      target: "Target: tampil di minimal dua forum ilmiah per tahun.",
+      target: "Sasarannya tampil di minimal dua forum ilmiah setiap tahun.",
     },
     {
       nomor: "04",
       judul: "Menjaga rekam jejak digital",
       isi: "Memperbarui portfolio ini setiap semester dan menghubungkannya dengan profil profesional.",
-      target: "Target: portfolio diperbarui tiap semester, terhubung LinkedIn.",
+      target: "Sasarannya portfolio diperbarui tiap semester, lalu dihubungkan ke LinkedIn.",
     },
   ],
 
@@ -496,7 +496,7 @@ export const DATA = {
     pertanyaan:
       "Setelah menjalani MBKM, apakah personal brand yang saya inginkan sudah sesuai dengan diri saya yang sebenarnya?",
     jawaban:
-      "Sebagian besar sudah. Saya menikmati membangun sistem dan menyusun bahan ajar, dan MBKM membuktikan saya bisa memimpin tim kecil untuk menyelesaikannya. Yang berubah adalah gambaran saya tentang seorang guru: saya mengira cukup menguasai teknologi, ternyata yang lebih menentukan adalah kemampuan menjelaskan, mendengarkan, dan mengelola kelas. Karena itu brand saya berbunyi “membangun infrastruktur pembelajaran digital”. Bukan karena teknologinya, tetapi karena tujuannya: membuat siswa lebih mampu berpikir.",
+      "Sebagian besar sudah. Saya menikmati membangun sistem dan menyusun bahan ajar, dan MBKM membuktikan saya bisa memimpin tim kecil untuk menyelesaikannya. Yang berubah adalah gambaran saya tentang seorang guru: saya mengira cukup menguasai teknologi, ternyata yang lebih menentukan adalah kemampuan menjelaskan, mendengarkan, dan mengelola kelas. Karena itu brand saya berbunyi “membangun infrastruktur pembelajaran digital”. Bukan karena teknologinya. Yang lebih menentukan adalah bahwa teknologi itu membuat siswa lebih mampu berpikir.",
   },
 
   /**

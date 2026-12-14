@@ -24,7 +24,7 @@ export default function KegiatanSection() {
             </h2>
             <p className="text-muted-foreground md:text-lg/relaxed lg:text-base/relaxed xl:text-lg/relaxed text-balance text-center max-w-2xl">
               Kegiatan Hibah Jarpak ID 2652 di SMA Unggulan RUSHD Sragen,
-              Agustus–Desember 2026. Dua kegiatan bertanda{" "}
+              Agustus sampai Desember 2026. Dua kegiatan bertanda{" "}
               <strong className="text-foreground">Penanggung Jawab</strong> saya
               pimpin langsung.
             </p>

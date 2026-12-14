@@ -21,7 +21,7 @@ export default function RefleksiSection() {
             </h2>
             <p className="text-muted-foreground md:text-lg/relaxed lg:text-base/relaxed xl:text-lg/relaxed text-balance text-center max-w-2xl">
               Apa yang berubah selama lima bulan mendampingi siswa dan memimpin
-              tim — termasuk hal yang masih perlu saya perbaiki.
+              tim, termasuk hal yang masih perlu saya perbaiki.
             </p>
           </div>
         </div>

@@ -112,3 +112,34 @@ for i, page in enumerate(doc):
     pix.save(f"dashboard-hal{i+1}.png")
 PY
 ```
+
+## 10. Alat bantu: pasang gambar otomatis
+
+Setelah gambar terkumpul, tidak perlu memotong manual satu per satu.
+
+```bash
+# 1. Taruh semua gambar hasil ke folder ini (nama bebas, yang penting sama dengan nama tujuan)
+mkdir -p public/_sumber
+
+# 2. Jalankan
+pip install --break-system-packages pillow   # sekali saja
+python3 scripts/pasang-gambar.py
+
+# 3. Periksa lalu simpan
+npm run build
+git add -A && git commit -m "feat: pasang gambar portfolio"
+```
+
+Skrip `scripts/pasang-gambar.py` melakukan semua ini otomatis:
+
+- mencari berkas sumber berdasarkan nama, ekstensi apa pun (`.png`, `.jpeg`, `.webp`)
+- membetulkan orientasi foto HP yang terbalik
+- memotong ke rasio yang benar dari titik tengah, tanpa meregangkan gambar
+- menurunkan kualitas bertahap sampai ukuran berkas di bawah batas
+- membuat folder `logo/`, `karya/`, `kekuatan/`, `kegiatan/` bila belum ada
+- menampilkan laporan: mana yang berhasil, mana yang belum ada
+
+Untuk logo, skrip memakai mode "pas" (gambar utuh dengan latar putih) agar logo tidak terpotong.
+Untuk slot lain dipakai mode "potong" agar memenuhi seluruh bidang.
+
+Prompt lengkap untuk AI pencari gambar ada di `docs/PROMPT-CARI-GAMBAR.md`.

@@ -1,8 +1,8 @@
 # ── JUDUL BAGIAN KEGIATAN ──────────────────────────────────────────────
 
 label = Dokumentasi MBKM
-judul = Delapan Program Kerja
-intro = Kegiatan Hibah Jarpak ID 2652 di SMA Unggulan RUSHD Sragen, Agustus sampai Desember 2026. Dua kegiatan bertanda **Penanggung Jawab** saya pimpin langsung.
+judul = Program Kerja yang dilaksanakan
+intro = Kegiatan Hibah Jarpak ID 2652 di SMA Unggulan RUSHD Sragen
 tanda_pj = Penanggung Jawab
 label_pj = PJ
 

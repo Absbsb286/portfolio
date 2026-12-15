@@ -2,7 +2,7 @@
 
 judul = Menyederhanakan kecerdasan buatan agar bisa dipelajari siswa SMA
 brand = Instructional Designer
-situasi = Machine learning dianggap materi yang menuntut matematika lanjut, sehingga sulit dipahami siswa sekolah menengah.
-tindakan = Menyusun modul 7 bab dengan alur utuh, mulai dari data sensor, pengolahan Python, model sederhana, pengujian model, hingga dibungkus menjadi aplikasi web.
-dampak = Modul siap digunakan sebagai bahan belajar mandiri maupun terbimbing, dengan praktikum yang tetap bisa dijalankan meski laboratorium terbatas.
+situasi = Machine Learning dianggap materi yang menuntut matematika lanjut, sehingga sulit dipahami siswa sekolah menengah.
+tindakan = Menyusun Modul Machine Learning yang mudah digunakan dengan analogi sehari-hari, lengkap mulai dari data sensor, pengolahan Python, model sederhana, pengujian model, hingga dibungkus menjadi aplikasi web.
+dampak = Modul siap digunakan sebagai bahan belajar mandiri maupun terbimbing, dengan praktikum yang bisa dikerjakan
 

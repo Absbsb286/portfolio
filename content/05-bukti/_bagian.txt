@@ -1,8 +1,8 @@
 # ── JUDUL BAGIAN BUKTI ─────────────────────────────────────────────────
 
-label = Bukti Personal Branding
-judul = Bukti Nyata dari Lapangan
-intro = Lima bukti berikut disusun berurutan, mulai dari situasi, tindakan, sampai dampak.
+label = Personal Branding
+judul = Bukti Lapangan
+intro = Berikut adalah apa saja yang saya lakukan ketika menghadapi situasi, tindakan yang saya lakukan, dan dampak yang saya berikan
 label_situasi = Situasi
 label_tindakan = Tindakan
 label_dampak = Dampak

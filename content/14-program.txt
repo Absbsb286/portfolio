@@ -1,13 +1,12 @@
 # ── PROGRAM (dipakai di hero dan footer) ───────────────────────────────
 
-nama = Hibah Pembelajaran Berdampak (Jarpak)
-id = 2652
+nama = Portfolio
+id =
 judul = Penguatan Kompetensi Machine Learning Berbasis Mikrokontroler dan IoT untuk Mendukung SDG 4 dan SDG 9
 mitra = SMA Unggulan RUSHD Sragen
-skema = Asistensi Mengajar · 5 bulan
+skema = Asistensi Mengajar
 pembimbing = Anif Jamaluddin, S.Si., M.Si., Ph.D.
 label_pembimbing = Dosen pembimbing
-rekognisi = 12 SKS
 
 [sdg]
 - SDG 4 · Pendidikan Berkualitas

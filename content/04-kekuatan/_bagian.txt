@@ -1,6 +1,6 @@
 # ── JUDUL BAGIAN KEKUATAN ──────────────────────────────────────────────
 
 label = Kekuatan Utama
-judul = Lima Kekuatan dan Buktinya
+judul = Kekuatan dan Bukti
 intro = Setiap kekuatan di bawah ini disertai pekerjaan yang sudah dikerjakan selama kegiatan MBKM.
 

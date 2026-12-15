@@ -4,7 +4,7 @@
 
 label = Kontak
 judul = Mari Berdiskusi
-isi = Terbuka untuk diskusi mengenai pembelajaran fisika berbasis teknologi, pengembangan media pembelajaran, maupun kolaborasi proyek IoT dan machine learning di sekolah.
+isi = Mari berdiskusi tentang pembelajaran berbasis teknologi, website, maupun proyek IoT
 tombol_email = Kirim Email
 tombol_whatsapp = WhatsApp
 email = abdulfattahn@student.uns.ac.id
@@ -20,11 +20,5 @@ di_navbar = ya
 nama = Email
 url = mailto:abdulfattahn@student.uns.ac.id
 ikon = email
-di_navbar = ya
-
-[sosial.3]
-nama = GitHub
-url = https://github.com/Absbsb286
-ikon = github
 di_navbar = ya
 

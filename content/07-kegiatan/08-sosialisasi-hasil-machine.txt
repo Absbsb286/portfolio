@@ -3,7 +3,7 @@
 
 nomor = 08
 judul = Sosialisasi Hasil Machine Learning
-tanggal = 27 November 2026
+tanggal = 20 November 2026
 pj = Wardah Aulia
 saya = tidak
 deskripsi = Memperkenalkan manfaat, peluang, dan tantangan kecerdasan buatan kepada guru serta siswa.

@@ -3,7 +3,7 @@
 nama = SMA Unggulan RUSHD Sragen
 gelar = Mitra kegiatan asistensi mengajar (MBKM)
 mulai = 2026
-selesai = 2026
+selesai =
 logo = L02
 tautan = #kegiatan
 

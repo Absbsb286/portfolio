@@ -1,7 +1,7 @@
 # ── PENDIDIKAN 01: Universitas Sebelas Maret ──
 
 nama = Universitas Sebelas Maret
-gelar = S1 Pendidikan Fisika, FKIP · NIM K2324022
+gelar = S1 Pendidikan Fisika, FKIP (K2324022)
 mulai = 2024
 selesai = Sekarang
 logo = L01

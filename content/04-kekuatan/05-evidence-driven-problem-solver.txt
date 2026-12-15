@@ -4,8 +4,8 @@
 nomor = 05
 judul = Evidence-driven Problem Solver
 tag = Berbasis bukti
-ringkas = Membuktikan kualitas dengan pengujian, bukan dengan klaim.
-isi = Menjalankan pengujian fungsional, pengujian keamanan, serta pengujian kinerja dan keandalan, lalu mendokumentasikan hasilnya. Ketika kendala muncul, misalnya sensor rusak, jaringan tidak stabil, atau siswa kesulitan perangkat lunak referensi, solusi dicari dan dicatat, bukan dihindari.
+ringkas = Membuktikan kualitas dengan pengujian
+isi = Menjalankan pengujian fungsional, pengujian keamanan, serta pengujian kinerja dan keandalan, lalu mendokumentasikan hasilnya. Ketika kendala muncul, misalnya sensor rusak, website tidak bekerja sesuai keinginan, database tidak terhubung ke website, atau fitur yang belum sesuai dengan tujuan, saya akan mencari solusi, dan mendokumentasikan bagiamana cara menyelesaikan masalah tersebut
 bukti = Terbukti dari bab hasil pengujian pada laporan produk Smart Room.
 gambar = S05
 
